@@ -1,0 +1,13 @@
+menu_id,outlet_id,thu_tu,ten_vi,ten_en,loai,trang_thai,gio_bat_dau,gio_ket_thuc,ma_link
+LNG-BF,LNG,10,Bữa sáng,Breakfast,mon_an,Hiện,06:00,14:00,breakfast
+LNG-ASIA,LNG,20,À la carte Á,Asian à la carte,mon_an,Hiện,,,asia
+LNG-EU,LNG,30,À la carte Âu,Western à la carte,mon_an,Hiện,10:00,24:00,europe
+LNG-DES,LNG,40,Tráng miệng,Desserts,mon_an,Hiện,,,dessert
+LNG-TEA,LNG,50,Trà chiều,Afternoon Tea,mon_an,Hiện,13:00,18:00,afternoon-tea
+LNG-DRK,LNG,60,Đồ uống,Drink list,do_uong,Hiện,,,drinks
+LNG-SPR,LNG,70,Rượu mạnh,Spirits,do_uong,Hiện,,,spirits
+LNG-WINE,LNG,80,Rượu vang,Wine list,vang,Hiện,,,wine
+HRT-TA,HRT,10,Menu mang đi,Take away menu,mon_an,Ẩn,07:00,22:00,takeaway
+IRD-BF,IRD,10,Bữa sáng tại phòng,In-room breakfast,mon_an,Hiện,06:00,09:30,breakfast
+IRD-FOOD,IRD,20,Món ăn,Food menu,mon_an,Hiện,06:00,22:00,food
+IRD-DRK,IRD,30,Đồ uống,Drink list,do_uong,Hiện,,,drinks

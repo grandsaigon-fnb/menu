@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="vi" data-outlet="lounge">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rooftop Grand Lounge – Menu</title>
+<meta name="claude:search" content="Bản mẫu menu điện tử quét QR song ngữ Việt/Anh cho một rooftop lounge khách sạn. Khách chuyển giữa 4 menu con (món Á, món Âu, đồ uống, rượu vang), nhảy theo nhóm món, tìm món và đổi ngôn ngữ. Giao diện nền tối, chữ ngà, điểm nhấn vàng đồng, giống menu QR của nhà hàng.">
+<meta name="theme-color" content="#141316">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600&family=Playfair+Display:wght@500;600&display=swap">
+<link rel="stylesheet" href="../assets/themes.css">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <div class="brand">
+      <p id="osub">Hotel Grand Saigon</p>
+      <h1 id="oname">Rooftop Grand Lounge</h1>
+    </div>
+    <div class="lang" role="group" aria-label="Ngôn ngữ / Language">
+      <button type="button" data-l="vi" aria-pressed="true">VI</button>
+      <button type="button" data-l="en" aria-pressed="false">EN</button>
+    </div>
+  </div>
+</header>
+<p class="notice" id="notice" hidden></p>
+<div class="sticky">
+  <div class="wrap">
+    <nav class="tabs" id="tabs" aria-label="Menu"></nav>
+    <div class="cats" id="cats"></div>
+  </div>
+</div>
+<main class="wrap">
+  <p class="mhours" id="mhours" hidden></p>
+  <div class="search" role="search">
+    <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+    <input id="q" type="search" autocomplete="off" placeholder="Tìm món…" aria-label="Tìm món / Search">
+    <button id="clear" type="button" hidden><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+  </div>
+  <div id="list"><p class="loading">Đang tải menu… / Loading menu…</p></div>
+</main>
+<footer>
+  <div class="wrap">
+    <p id="fnote"></p>
+    <p id="fallergy"></p>
+    <div class="hrs" id="fmenus"></div>
+    <div class="bar">
+      <div class="when"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span id="fhours"></span></div>
+      <span class="ext" id="fhot"></span>
+    </div>
+  </div>
+</footer>
+<script src="../assets/config.js"></script>
+<script src="../assets/app.js"></script>
+</body>
+</html>
