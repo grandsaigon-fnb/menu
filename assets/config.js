@@ -24,7 +24,7 @@ window.MENU_CONFIG = {
   langs: ['vi', 'en'],          // thêm 'ko' sau này: thêm cột *_ko trong Sheet + nhãn bên dưới
   fallbackLang: 'en',
   timeZone: 'Asia/Ho_Chi_Minh',  // giờ phục vụ tính theo giờ Việt Nam, bất kể máy khách cài múi giờ nào
-  sampleNotice: true,           // tắt khi dùng dữ liệu thật
+  sampleNotice: false,          // tắt khi dùng dữ liệu thật
   ui: {
     vi: { search: 'Tìm món…', soldout: 'Hết món', empty: 'Không tìm thấy món phù hợp.', soon: 'Menu đang được cập nhật. Vui lòng hỏi nhân viên phục vụ.',
           hours: 'Giờ mở cửa', hotline: 'Hotline', ext: 'Máy lẻ', offline: 'Đang xem bản lưu gần nhất do mất kết nối.',
