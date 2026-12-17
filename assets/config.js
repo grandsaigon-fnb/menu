@@ -9,10 +9,10 @@
 window.MENU_CONFIG = {
   outlet: document.documentElement.dataset.outlet || 'lounge',
   sheet: {
-    outlets: '',
-    menus: '',
-    categories: '',
-    items: ''
+    outlets: 'https://docs.google.com/spreadsheets/d/e/2PACX-1vTSuRL3K5COw0KjtDUdLlGNv3IkPTu2-9Mvd99QrmaePHmk7l-70mnAbLjaUzoT7l7eSqyofAEYUEoS/pub?single=true&output=csv&gid=0',
+    menus: 'https://docs.google.com/spreadsheets/d/e/2PACX-1vTSuRL3K5COw0KjtDUdLlGNv3IkPTu2-9Mvd99QrmaePHmk7l-70mnAbLjaUzoT7l7eSqyofAEYUEoS/pub?single=true&output=csv&gid=1',
+    categories: 'https://docs.google.com/spreadsheets/d/e/2PACX-1vTSuRL3K5COw0KjtDUdLlGNv3IkPTu2-9Mvd99QrmaePHmk7l-70mnAbLjaUzoT7l7eSqyofAEYUEoS/pub?single=true&output=csv&gid=2',
+    items: 'https://docs.google.com/spreadsheets/d/e/2PACX-1vTSuRL3K5COw0KjtDUdLlGNv3IkPTu2-9Mvd99QrmaePHmk7l-70mnAbLjaUzoT7l7eSqyofAEYUEoS/pub?single=true&output=csv&gid=3'
   },
   backup: {
     outlets: '../data/outlets.csv',
