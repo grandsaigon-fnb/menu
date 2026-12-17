@@ -1,0 +1,12 @@
+khoa,gia_tri,mo_ta
+ten_trang_vi,Menu Tiệc - Tiệc Cưới,Tên hiện trên đầu trang (tiếng Việt)
+ten_trang_en,Banquet & Wedding Menu,Tên hiện trên đầu trang (tiếng Anh)
+so_khach_moi_ban,10,"Số khách cho 1 bàn, giá món tính theo bàn này"
+phi_phuc_vu,,"Phí phục vụ, ghi dạng 5%. Để trống thì web ghi giá chưa gồm phí phục vụ"
+vat,,"Thuế VAT, ghi dạng 8% hoặc 10%. Để trống thì web ghi giá chưa gồm VAT"
+so_ban_toi_thieu,,Số bàn tối thiểu. Để trống là không giới hạn
+hotline,,"Số điện thoại hoặc máy lẻ bộ phận tiệc, hiện ở cuối trang và nút gọi"
+ghi_chu_vi,,"Lưu ý thêm cho khách (tiếng Việt), không bắt buộc"
+ghi_chu_en,,"Lưu ý thêm cho khách (tiếng Anh), không bắt buộc"
+nhom_khai_vi_lanh,BQT-B,"Mã nhóm Khai vị lạnh (tab NHOM), dùng cho gói khai vị"
+nhom_khai_vi_nong,BQT-C,"Mã nhóm Khai vị nóng (tab NHOM), dùng cho gói khai vị"
