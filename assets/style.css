@@ -37,7 +37,7 @@ header.top .wrap{display:flex;align-items:flex-start;justify-content:space-betwe
 
 /* Giờ phục vụ, tìm kiếm */
 .mhours{display:flex;align-items:center;gap:8px;margin:16px 0 0;padding:10px 14px;border-radius:12px;background:var(--c-low);border:1px solid var(--line);color:var(--acc);font-size:15px}
-.mhours.warn{color:var(--hot-ink);border-color:var(--hot-bg);background:#24191a}
+.mhours.warn{color:var(--hot-ink);border-color:var(--hot-bg);background:var(--warn-bg,#24191a)}
 .search{position:relative;display:flex;align-items:center;margin:12px 0 0}
 .search>svg{position:absolute;left:14px;color:var(--mute);pointer-events:none}
 .search input{width:100%;font-size:16px;padding:11px 44px;min-height:46px;border-radius:999px;border:1px solid var(--line);background:var(--c-low);-webkit-appearance:none;appearance:none}

@@ -11,3 +11,34 @@
   --head:'Playfair Display',Georgia,serif;
   color-scheme:dark;
 }
+
+/* In-Room Dining: bản Stitch nền sáng (light theme của "Grand Saigon Nocturne"), sáng, gọn, dễ đọc trong phòng. */
+:root[data-outlet=ird]{
+  --bg:#fdf8fc; --c-low:#ffffff; --c:#f7f2f6; --c-high:#ebe7eb;
+  --line:#d1c5b4; --outline:#7f7667;
+  --ink:#1c1b1e; --mute:#4d4639;
+  --acc:#775a1a; --acc-c:#c8a45d; --on-acc:#ffffff; --on-acc-c:#513a00;
+  --sig-bg:#f6e0bb; --sig-ink:#5a4520;
+  --veg-bg:#dcebd3; --veg-ink:#2e4a24;
+  --hot-bg:#ffdad6; --hot-ink:#93000a;
+  --out-bg:#ba1a1a; --out-ink:#ffffff;
+  --warn-bg:#fff1ef;
+  --head:'Playfair Display',Georgia,serif;
+  color-scheme:light;
+}
+
+/* Heritage 1930 Cafe: hoài cổ, Sài Gòn xưa. Theo mục 03 tài liệu: nền kem giấy, nâu cà phê, xanh rêu, tiêu đề Cormorant Garamond. */
+:root[data-outlet=heritage]{
+  --bg:#f6efe2; --c-low:#fdf8ef; --c:#efe5d3; --c-high:#e6d9c2;
+  --line:#d8c8ad; --outline:#8a7a62;
+  --ink:#2e2118; --mute:#5c4a3a;
+  --acc:#6b4428; --acc-c:#a9825f; --on-acc:#fdf8ef; --on-acc-c:#3e2614;
+  --sig-bg:#e9d6b8; --sig-ink:#5a3a1f;
+  --veg-bg:#d9e2cc; --veg-ink:#3d5230;
+  --hot-bg:#f6d6cb; --hot-ink:#8a2a12;
+  --out-bg:#8a2a12; --out-ink:#fdf8ef;
+  --warn-bg:#fbeee6;
+  --head:'Cormorant Garamond',Georgia,serif;
+  color-scheme:light;
+}
+:root[data-outlet=heritage] h1,:root[data-outlet=heritage] section.cat h2{font-weight:600;letter-spacing:.01em}

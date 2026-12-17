@@ -26,13 +26,13 @@ window.MENU_CONFIG = {
   timeZone: 'Asia/Ho_Chi_Minh',  // giờ phục vụ tính theo giờ Việt Nam, bất kể máy khách cài múi giờ nào
   sampleNotice: true,           // tắt khi dùng dữ liệu thật
   ui: {
-    vi: { search: 'Tìm món…', soldout: 'Hết món', empty: 'Không tìm thấy món phù hợp.',
+    vi: { search: 'Tìm món…', soldout: 'Hết món', empty: 'Không tìm thấy món phù hợp.', soon: 'Menu đang được cập nhật. Vui lòng hỏi nhân viên phục vụ.',
           hours: 'Giờ mở cửa', hotline: 'Hotline', ext: 'Máy lẻ', offline: 'Đang xem bản lưu gần nhất do mất kết nối.',
           error: 'Chưa tải được menu. Vui lòng thử lại hoặc hỏi nhân viên phục vụ.',
           sample: 'Bản xem thử: menu thật từ Google Sheet ngày 17/12, chưa duyệt.', clear: 'Xóa', menus: 'Menu',
           served: 'Phục vụ', closedNow: 'Hiện chưa phục vụ', menuHours: 'Giờ phục vụ từng menu',
           allergy: 'Vui lòng báo cho nhân viên nếu quý khách dị ứng hoặc kiêng bất kỳ thực phẩm nào.' },
-    en: { search: 'Search dishes…', soldout: 'Sold out', empty: 'No matching items.',
+    en: { search: 'Search dishes…', soldout: 'Sold out', empty: 'No matching items.', soon: 'Our menu is being updated. Please ask our staff.',
           hours: 'Opening hours', hotline: 'Hotline', ext: 'Ext.', offline: 'You are viewing the last saved menu (offline).',
           error: 'The menu could not be loaded. Please try again or ask our staff.',
           sample: 'Preview: real menu from the Google Sheet (17 Dec), not yet approved.', clear: 'Clear', menus: 'Menus',

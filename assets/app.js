@@ -166,7 +166,7 @@ function render(){
   $('#list').innerHTML = sections.length ? sections.map(s => `<section class="cat" id="c-${esc(s.c.cat_id)}">
       <h2>${esc(T(s.c, 'ten'))}${S.q ? `<small>${esc(T(s.m, 'ten'))}</small>` : ''}</h2>
       ${s.its.map(i => itemHTML(i, s.m.loai === 'vang')).join('')}
-    </section>`).join('') : `<p class="empty">${esc(U('empty'))}</p>`;
+    </section>`).join('') : `<p class="empty">${esc(U(P.menus.length ? 'empty' : 'soon'))}</p>`;
 
   $('#fhours').textContent = T(o, 'gio_mo_cua');
   $('#fallergy').textContent = U('allergy');
