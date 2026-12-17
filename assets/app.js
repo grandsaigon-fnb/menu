@@ -241,11 +241,26 @@ function spy(){
   for (const s of document.querySelectorAll('section.cat')) if (s.getBoundingClientRect().top <= top) cur = s.id.slice(2);
   for (const b of btns){
     const on = b.dataset.id === cur;
-    if (on && !b.classList.contains('on')) bar.scrollTo({ left: b.offsetLeft - bar.offsetLeft - bar.clientWidth / 2 + b.offsetWidth / 2, behavior: 'smooth' });
+    if (on && !b.classList.contains('on') && !wide.matches) bar.scrollTo({ left: b.offsetLeft - bar.offsetLeft - bar.clientWidth / 2 + b.offsetWidth / 2, behavior: 'smooth' });
     b.classList.toggle('on', on);
   }
 }
 addEventListener('scroll', () => { if (!ticking){ ticking = true; requestAnimationFrame(() => { spy(); ticking = false }) } }, { passive: true });
+/* Màn hình rộng (tablet ngang, máy tính ≥ 1100px): ô tìm món + nhóm món dời sang cột trái, dính khi cuộn.
+   Điện thoại và tablet dọc giữ nguyên bố cục cũ. */
+const wide = matchMedia('(min-width: 1100px)');
+function layout(){
+  let side = $('#side');
+  if (wide.matches && !side){
+    side = document.createElement('aside'); side.id = 'side'; side.className = 'side';
+    side.append($('.search'), $('#cats')); $('main').prepend(side);
+  } else if (!wide.matches && side){
+    $('.sticky .wrap').append($('#cats')); $('#list').before($('.search')); side.remove();
+  }
+  measure(); if (S.data) spy();
+}
+wide.addEventListener ? wide.addEventListener('change', layout) : wide.addListener(layout);
+layout();
 addEventListener('resize', () => { measure(); edges($('#tabs')) });
 
 $('#cats').addEventListener('click', e => {
