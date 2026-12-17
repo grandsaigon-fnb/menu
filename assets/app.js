@@ -4,7 +4,7 @@ const C = window.MENU_CONFIG;
 const $ = s => document.querySelector(s);
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const fold = s => String(s || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/đ/gi, 'd').toLowerCase();
-const CACHE = 'gs-menu-' + C.outlet, LANGKEY = 'gs-menu-lang';
+const CACHE = 'gs-menu-' + C.outlet, LANGKEY = 'gs-menu-lang', THEMEKEY = 'gs-menu-theme';
 const store = { get(k){ try { return localStorage.getItem(k) } catch { return null } },
                 set(k,v){ try { localStorage.setItem(k,v) } catch {} } };
 
@@ -26,11 +26,24 @@ function parseCSV(text){
 /* trang_thai: OUTLETS/MENUS/CATEGORIES = Hiện/Ẩn; ITEMS = Đang bán/Hết món/Ẩn */
 const status = s => { const v = fold(s); return v === 'an' ? 'hidden' : v === 'het mon' ? 'soldout' : 'on' };
 const num = v => String(v || '').replace(/\D/g, '');   // CSV locale vi_VN có thể ra 180.000
-const S = { lang: null, data: null, menu: null, q: '', offline: false };
+const S = { lang: null, data: null, menu: null, q: '', offline: false, dich: {}, auto: false };
 const savedLang = store.get(LANGKEY);
-S.lang = C.langs.includes(savedLang) ? savedLang : ((navigator.language || '').toLowerCase().startsWith('vi') ? 'vi' : 'en');
+/* Lần đầu: theo ngôn ngữ điện thoại của khách, không có trong danh sách thì tiếng Anh */
+const phoneLang = () => { for (const l of (navigator.languages || [navigator.language || ''])) { const c = l.toLowerCase().slice(0, 2); if (C.langs.includes(c)) return c } return 'en' };
+S.lang = C.langs.includes(savedLang) ? savedLang : phoneLang();
 
-const T = (row, f) => row[f + '_' + S.lang] || row[f + '_' + C.fallbackLang] || row[f + '_vi'] || '';
+/* Bản dịch tab DICH: S.dich[ngôn ngữ][mã] = { ten, mo_ta, ok }. Mã: item_id, cat_id, menu_id, outlet_id; trường khác của outlet: LNG:phu_de */
+const rowKey = r => r.item_id || r.cat_id || r.menu_id || r.outlet_id || '';
+function dichOf(row, f){
+  const D = S.dich[S.lang]; if (!D) return null;
+  const k = rowKey(row);
+  const e = f === 'ten' || f === 'mo_ta' ? D[k] : D[k + ':' + f];
+  const v = e && (f === 'mo_ta' ? e.mo_ta : e.ten);
+  if (!v) return null;
+  if (!e.ok) S.auto = true;
+  return v;
+}
+const T = (row, f) => row[f + '_' + S.lang] || dichOf(row, f) || row[f + '_' + C.fallbackLang] || row[f + '_vi'] || '';
 const U = k => C.ui[S.lang]?.[k] ?? C.ui[C.fallbackLang][k];
 const money = n => (Number(num(n)) / (C.priceDivisor || 1)).toLocaleString(S.lang === 'vi' ? 'vi-VN' : 'en-US', { maximumFractionDigits: 1 });
 const unit = u => { const x = C.units[fold(u).trim()] || C.units[(u||'').trim()]; return x ? (x[S.lang] || x.en) : u };
@@ -74,6 +87,24 @@ async function load(){
   return fetchAll(C.backup);          // chưa nối Sheet: bản chép trong data/ là nguồn chính
 }
 
+/* Tab DICH không bắt buộc: lỗi thì thử bản chép data/dich.csv, vẫn lỗi thì chỉ còn Việt/Anh */
+async function loadDich(){
+  if (!C.dich) return;
+  for (const url of [C.dich.sheet, C.dich.backup].filter(Boolean)){
+    try {
+      const r = await fetch(url, { cache: 'no-cache' }); if (!r.ok) continue;
+      const rows = parseCSV(await r.text()).filter(x => x.ma && x.ngon_ngu);
+      if (!rows.length) continue;
+      const D = {};
+      for (const x of rows){
+        const l = x.ngon_ngu.toLowerCase();
+        (D[l] ||= {})[x.ma] = { ten: x.ten, mo_ta: x.mo_ta, ok: fold(x.trang_thai) === 'da duyet' };
+      }
+      S.dich = D; return;
+    } catch {}
+  }
+}
+
 function prep(d){
   const outlet = d.outlets.find(o => o.slug === C.outlet) || d.outlets[0] || {};
   const menus = d.menus.filter(m => m.outlet_id === outlet.outlet_id && status(m.trang_thai) !== 'hidden').sort((a,b) => (+a.thu_tu||0) - (+b.thu_tu||0));
@@ -103,7 +134,7 @@ function priceHTML(it){
 
 function itemHTML(it, wine){
   const out = status(it.trang_thai) === 'soldout';
-  const other = S.lang === 'vi' ? it.ten_en : it.ten_vi;
+  const other = S.lang === 'vi' ? it.ten_en : S.lang === 'en' ? it.ten_vi : it.ten_en;
   const name = T(it, 'ten');
   const desc = T(it, 'mo_ta');
   const meta = wine ? [T(it, 'vung'), it.giong_nho].filter(Boolean).join(' · ') : '';
@@ -123,11 +154,9 @@ function itemHTML(it, wine){
 
 function render(){
   const P = prep(S.data);
+  S.auto = false;
   document.documentElement.lang = S.lang;
-  document.querySelectorAll('.lang button').forEach(b => b.setAttribute('aria-pressed', b.dataset.l === S.lang));
-  $('#notice').hidden = !(C.sampleNotice || S.offline);
-  $('#notice').className = 'notice' + (S.offline ? ' warn' : '');
-  $('#notice').textContent = S.offline ? U('offline') : U('sample');
+  langUI();
   $('#q').placeholder = U('search');
   $('#clear').setAttribute('aria-label', U('clear'));
   $('#clear').hidden = !S.q;
@@ -152,7 +181,7 @@ function render(){
   if (S.q){
     const q = fold(S.q);
     for (const m of P.menus) for (const c of P.cats.filter(c => c.menu_id === m.menu_id)){
-      const its = P.items.filter(i => i.cat_id === c.cat_id && (fold(i.ten_vi).includes(q) || fold(i.ten_en).includes(q)));
+      const its = P.items.filter(i => i.cat_id === c.cat_id && [i.ten_vi, i.ten_en, T(i, 'ten')].some(t => fold(t).includes(q)));
       if (its.length) sections.push({ c, m, its });
     }
   } else {
@@ -179,7 +208,12 @@ function render(){
   const timed = P.menus.filter(hasHours);
   $('#fmenus').innerHTML = timed.length ? `<b>${esc(U('menuHours'))}</b>` + timed.map(m => `<span>${esc(T(m, 'ten'))}: ${esc(hoursText(m))}</span>`).join('') : '';
   $('#fmenus').hidden = !timed.length;
-    measure(); spy();
+  /* Dòng báo: mất mạng (cảnh báo), bản xem thử, hoặc bản dịch tự động chưa duyệt */
+  const note = [S.offline && U('offline'), !S.offline && C.sampleNotice && U('sample'), S.auto && U('auto')].filter(Boolean);
+  $('#notice').hidden = !note.length;
+  $('#notice').className = 'notice' + (S.offline ? ' warn' : '');
+  $('#notice').textContent = note.join(' ');
+  measure(); spy();
 }
 
 function centerTab(){
@@ -218,16 +252,44 @@ $('#cats').addEventListener('click', e => {
   const b = e.target.closest('button'); if (!b) return;
   document.getElementById('c-' + b.dataset.id)?.scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
 });
-document.querySelector('.lang').addEventListener('click', e => {
-  const b = e.target.closest('button'); if (!b) return;
-  S.lang = b.dataset.l; store.set(LANGKEY, S.lang); if (S.data) render();
+/* Nút ngôn ngữ: 1 nút nhỏ ở đầu trang, bấm mở bảng chọn từ dưới lên */
+const sheet = $('#langs');
+function langUI(){
+  $('#langCode').textContent = C.langShort[S.lang] || S.lang.toUpperCase();
+  $('#langBtn').setAttribute('aria-label', U('language') + ': ' + C.langNames[S.lang]);
+  $('#langTitle').textContent = U('language');
+  $('#langClose').setAttribute('aria-label', U('close'));
+  $('#themeBtn').setAttribute('aria-label', U('theme'));
+  $('#langList').innerHTML = C.langs.map(l => `<button type="button" data-l="${l}" lang="${l}" aria-pressed="${l === S.lang}"><span>${esc(C.langNames[l])}</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg></button>`).join('');
+}
+$('#langBtn').addEventListener('click', () => { langUI(); sheet.showModal ? sheet.showModal() : sheet.setAttribute('open', '') });
+const closeSheet = () => sheet.close ? sheet.close() : sheet.removeAttribute('open');
+$('#langClose').addEventListener('click', closeSheet);
+sheet.addEventListener('click', e => {
+  if (e.target === sheet) return closeSheet();        // bấm ra ngoài bảng
+  const b = e.target.closest('button[data-l]'); if (!b) return;
+  S.lang = b.dataset.l; store.set(LANGKEY, S.lang); closeSheet(); if (S.data) render(); else langUI();
 });
+
+/* Nút sáng / tối: mặc định theo tông của outlet (data-theme trong HTML), khách đổi thì nhớ cho lần sau */
+const root = document.documentElement;
+function themeUI(){
+  const dark = root.dataset.theme === 'dark';
+  $('#themeBtn').setAttribute('aria-pressed', dark);
+  const m = document.querySelector('meta[name=theme-color]');
+  if (m) m.content = getComputedStyle(root).getPropertyValue('--bg').trim();
+}
+$('#themeBtn').addEventListener('click', () => {
+  root.dataset.theme = root.dataset.theme === 'dark' ? 'light' : 'dark';
+  store.set(THEMEKEY, root.dataset.theme); themeUI();
+});
+themeUI(); langUI();
 function route(){ S.menu = location.hash.slice(1) || S.menu; if (S.q){ S.q = ''; $('#q').value = '' } if (S.data){ render(); scrollTo(0, Math.min(scrollY, $('main').offsetTop - $('.sticky').offsetHeight)) } }
 addEventListener('hashchange', route);
 $('#q').addEventListener('input', e => { S.q = e.target.value.trim(); render() });
 $('#clear').addEventListener('click', () => { $('#q').value = ''; S.q = ''; render(); $('#q').focus() });
 
 S.menu = location.hash.slice(1) || null;
-load().then(d => { S.data = d; render(); setInterval(() => { if (!S.q) render() }, 60000) })
+Promise.all([load(), loadDich()]).then(([d]) => { S.data = d; render(); setInterval(() => { if (!S.q) render() }, 60000) })
   .catch(() => { $('#list').innerHTML = `<p class="err">${esc(U('error'))}</p>` });
 }
