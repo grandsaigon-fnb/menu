@@ -87,6 +87,14 @@ async function load(){
   return fetchAll(C.backup);          // chưa nối Sheet: bản chép trong data/ là nguồn chính
 }
 
+/* Ảnh món: images/anh.json do bộ đồng bộ Drive tự ghi (mã món -> phiên bản ảnh).
+   Cột anh trong Sheet vẫn ưu tiên nếu có ghi; trống thì tìm ảnh theo mã món. */
+let ANH = {};
+async function loadAnh(){
+  try { const r = await fetch(C.imageBase + 'anh.json', { cache: 'no-cache' }); if (r.ok) ANH = (await r.json()).mon || {} } catch (e) {}
+}
+const imgSrc = it => it.anh ? C.imageBase + it.anh : ANH[it.item_id] ? `${C.imageBase}mon/${it.item_id}.webp?v=${ANH[it.item_id]}` : '';
+
 /* Tab DICH không bắt buộc: lỗi thì thử bản chép data/dich.csv, vẫn lỗi thì chỉ còn Việt/Anh */
 async function loadDich(){
   if (!C.dich) return;
@@ -138,7 +146,8 @@ function itemHTML(it, wine){
   const name = T(it, 'ten');
   const desc = T(it, 'mo_ta');
   const meta = wine ? [T(it, 'vung'), it.giong_nho].filter(Boolean).join(' · ') : '';
-  return `<article class="card${out ? ' soldout' : ''}${it.anh ? ' img' : ''}">
+  const src = imgSrc(it);
+  return `<article class="card${out ? ' soldout' : ''}${src ? ' img' : ''}">
     <div class="txt">
       <div class="row">
         <h3>${esc(name)}${wine && it.nien_vu ? ` <span class="yr">${esc(it.nien_vu)}</span>` : ''}${!wine && other && other !== name ? `<span class="alt">${esc(other)}</span>` : ''}</h3>
@@ -148,7 +157,7 @@ function itemHTML(it, wine){
       ${desc ? `<p class="desc">${esc(desc)}</p>` : ''}
       ${tagsHTML(it, out)}
     </div>
-    ${it.anh ? `<img src="${esc(C.imageBase + it.anh)}" alt="" loading="lazy" onerror="this.parentNode.classList.remove('img');this.remove()">` : ''}
+     ${src ? `<img src="${esc(src)}" alt="" loading="lazy" onerror="this.parentNode.classList.remove('img');this.remove()">` : ''}
   </article>`;
 }
 
@@ -305,6 +314,6 @@ $('#q').addEventListener('input', e => { S.q = e.target.value.trim(); render() }
 $('#clear').addEventListener('click', () => { $('#q').value = ''; S.q = ''; render(); $('#q').focus() });
 
 S.menu = location.hash.slice(1) || null;
-Promise.all([load(), loadDich()]).then(([d]) => { S.data = d; render(); setInterval(() => { if (!S.q) render() }, 60000) })
+Promise.all([load(), loadDich(), loadAnh()]).then(([d]) => { S.data = d; render(); setInterval(() => { if (!S.q) render() }, 60000) })
   .catch(() => { $('#list').innerHTML = `<p class="err">${esc(U('error'))}</p>` });
 }

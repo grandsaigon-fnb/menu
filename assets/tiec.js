@@ -5,7 +5,7 @@
    Giá ở đây CHỈ LÀ ƯỚC TÍNH THAM KHẢO, không đặt món, không thanh toán, không phải báo giá. */
 {
 const TIEC = {
-  imageBase: '../images/tiec/',   // cột anh (MON, SET): tên file .webp trong thư mục images/tiec/
+  imageBase: '../images/tiec/',   // ảnh tự đồng bộ từ Drive (Goc/Tiec, tên file = mã món / mã set); cột anh ghi tên file thì ưu tiên
   sheet: {
     tham_so: 'https://docs.google.com/spreadsheets/d/e/2PACX-1vSFP_-90hQqtEDAB09f4XkA7pmBKvUHWhe9wcxa4turxXd4VP6TNOubYBNMATXX04zcCGBpo93_wMWY/pub?single=true&output=csv&gid=0',
     nhom: 'https://docs.google.com/spreadsheets/d/e/2PACX-1vSFP_-90hQqtEDAB09f4XkA7pmBKvUHWhe9wcxa4turxXd4VP6TNOubYBNMATXX04zcCGBpo93_wMWY/pub?single=true&output=csv&gid=1',
@@ -168,7 +168,14 @@ const ICON = {
   copy: '<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"/></svg>',
   phone: '<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 0-2 2A16 16 0 0 1 3 6a2 2 0 0 0 2-2"/></svg>'
 };
-const img = (f, cls) => f ? `<img class="${cls}" src="${esc(TIEC.imageBase + f)}" alt="" loading="lazy" onerror="this.remove()">` : '';
+let ANH = {};
+async function loadAnh(){
+  try { const r = await fetch('../images/anh.json', { cache: 'no-cache' }); if (r.ok) ANH = (await r.json()).tiec || {} } catch (e) {}
+}
+const img = (f, cls, ma) => {
+  const src = f ? TIEC.imageBase + f : ANH[ma] ? `${TIEC.imageBase}${ma}.webp?v=${ANH[ma]}` : '';
+  return src ? `<img class="${cls}" src="${esc(src)}" alt="" loading="lazy" onerror="this.remove()">` : '';
+};
 const tel = h => String(h || '').replace(/[^\d+]/g, '');
 
 function renderTop(){
@@ -216,7 +223,7 @@ function renderSets(){
   const list = D.sets.filter(s => !S.tier || s.hang === S.tier);
   $('#p-set').innerHTML = `<p class="lead">${esc(L.setLead)}</p><div class="sets">` + list.map(s => `
     <article class="set">
-      ${img(s.anh, 'set-img')}
+      ${img(s.anh, 'set-img', s.set_id)}
       <div class="set-hd">
         <h3>${esc(T(s, 'ten'))}</h3>
         <p class="price num"><b>${money(s.price)}</b><span>${esc(L.cur)} ${esc(L.perTable(D.guests))}</span></p>
@@ -241,7 +248,7 @@ function renderAlc(){
     html += `<section class="cat" id="c-${esc(c.cat_id)}"><h2>${esc(c.ma_nhom)}. ${esc(T(c, 'ten'))}<small>${esc(L.cur)} ${esc(L.perTable(D.guests))}</small></h2><div class="items">` +
       its.map(m => { const on = picked.has(m.item_id); return `
         <div class="item${m.off ? ' off' : ''}">
-          ${img(m.anh, 'thumb')}
+          ${img(m.anh, 'thumb', m.item_id)}
           <div class="nm"><b>${esc(T(m, 'ten'))}</b>${S.lang === 'vi' && m.ten_en ? `<small>${esc(m.ten_en)}</small>` : ''}${m.off ? `<span class="soldout">${esc(L.soldout)}</span>` : ''}</div>
           <span class="pr num">${money(m.price)}</span>
           <button type="button" class="add" data-pick="${esc(m.item_id)}" aria-pressed="${on}" aria-label="${esc(on ? L.remove : L.add)}: ${esc(T(m, 'ten'))}"${m.off ? ' disabled' : ''}>${on ? ICON.check : ICON.plus}</button>
@@ -356,7 +363,7 @@ document.addEventListener('change', e => {
   if (e.target.id === 'ban'){ S.pick.ban = Math.max(1, parseInt(e.target.value, 10) || 1); savePick(); render() }
 });
 
-load().then(raw => {
+Promise.all([load(), loadAnh()]).then(([raw]) => {
   S.data = prepare(raw);
   S.tier = S.data.tiers[0] || '';
   S.cat = (S.data.cats[0] || {}).cat_id || '';

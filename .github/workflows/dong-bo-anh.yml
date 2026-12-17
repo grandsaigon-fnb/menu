@@ -1,0 +1,61 @@
+# Đồng bộ ảnh món: Google Drive "03_Hinh anh mon/Goc" -> WebP -> images/ trên web.
+# Chạy mỗi 30 phút, hoặc bấm "Run workflow" ở tab Actions để chạy ngay.
+# Cần secret GOOGLE_SA_KEY (khoá JSON tài khoản máy, đã được chia sẻ thư mục Goc quyền Người xem).
+name: Đồng bộ ảnh món từ Drive
+
+on:
+  schedule:
+    - cron: '7,37 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  actions: write
+  pages: write
+
+concurrency:
+  group: dong-bo-anh
+  cancel-in-progress: false
+
+jobs:
+  dong-bo:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      GOOGLE_SA_KEY: ${{ secrets.GOOGLE_SA_KEY }}
+      DRIVE_FOLDER_ID: 1MszDqA8l4X7PVogW-5v-L8ZmoaG5gntB
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+          cache-dependency-path: scripts/requirements.txt
+
+      - run: pip install -r scripts/requirements.txt
+
+      - name: Lấy ảnh từ Drive, đổi sang WebP
+        run: python scripts/dong_bo_anh.py
+
+      - name: Đưa ảnh lên web
+        run: |
+          git add images
+          if git diff --cached --quiet; then echo "Không có ảnh mới."; exit 0; fi
+          git config user.name "Đồng bộ ảnh"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Ảnh món: đồng bộ từ Drive"
+          git push
+          gh api -X POST "repos/${{ github.repository }}/pages/builds" >/dev/null 2>&1 || true
+        env:
+          GH_TOKEN: ${{ github.token }}
+
+      # GitHub tắt lịch chạy tự động nếu repo 60 ngày không có thay đổi: mỗi ngày 1 lần bật lại cho chắc.
+      - name: Giữ lịch chạy tự động
+        if: github.event_name == 'schedule'
+        run: |
+          if [ "$(date -u +%H%M)" \< "0040" ]; then
+            gh api -X PUT "repos/${{ github.repository }}/actions/workflows/dong-bo-anh.yml/enable" || true
+          fi
+        env:
+          GH_TOKEN: ${{ github.token }}
