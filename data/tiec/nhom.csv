@@ -1,0 +1,12 @@
+cat_id,thu_tu,ma_nhom,ten_vi,ten_en,trang_thai
+BQT-A,1,A,ĂN NHẸ,Light Bites,Hiện
+BQT-B,2,B,KHAI VỊ LẠNH,Cold Appetizers,Hiện
+BQT-C,3,C,KHAI VỊ NÓNG,Hot Appetizers,Hiện
+BQT-D,4,D,SÚP,Soups,Hiện
+BQT-E,5,E,HẢI SẢN,Seafood,Hiện
+BQT-F,6,F,GIA CẦM,Poultry,Hiện
+BQT-G,7,G,GIA SÚC,Meat,Hiện
+BQT-H,8,H,RAU,Vegetables,Hiện
+BQT-I,9,I,CƠM - MÌ,Rice & Noodles,Hiện
+BQT-J,10,J,LẨU,Hot Pots,Hiện
+BQT-K,11,K,TRÁNG MIỆNG,Desserts,Hiện
