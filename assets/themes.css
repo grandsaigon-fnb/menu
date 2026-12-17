@@ -1,5 +1,6 @@
 /* Màu, font từng outlet. Lounge theo quy chuẩn Stitch "Grand Saigon Nocturne" (17/12/2026). */
-:root[data-outlet=lounge]{
+:root[data-outlet=lounge],
+:root[data-outlet=ird][data-theme=dark]{
   --bg:#141316; --c-low:#1c1b1e; --c:#201f22; --c-high:#2b292d;
   --line:#4d4639; --outline:#9a8f80;
   --ink:#e6e1e5; --mute:#d1c5b4;
@@ -8,12 +9,14 @@
   --veg-bg:#2e3b2c; --veg-ink:#bcd6ad;
   --hot-bg:#4c2a22; --hot-ink:#f5bba9;
   --out-bg:#93000a; --out-ink:#ffdad6;
+  --warn-bg:#24191a;
   --head:'Playfair Display',Georgia,serif;
   color-scheme:dark;
 }
 
 /* In-Room Dining: bản Stitch nền sáng (light theme của "Grand Saigon Nocturne"), sáng, gọn, dễ đọc trong phòng. */
-:root[data-outlet=ird]{
+:root[data-outlet=ird],
+:root[data-outlet=lounge][data-theme=light]{
   --bg:#fdf8fc; --c-low:#ffffff; --c:#f7f2f6; --c-high:#ebe7eb;
   --line:#d1c5b4; --outline:#7f7667;
   --ink:#1c1b1e; --mute:#4d4639;
@@ -42,3 +45,17 @@
   color-scheme:light;
 }
 :root[data-outlet=heritage] h1,:root[data-outlet=heritage] section.cat h2{font-weight:600;letter-spacing:.01em}
+
+/* Heritage bản tối: nền nâu cà phê đậm, chữ kem, điểm nhấn caramel; giữ font và tinh thần hoài cổ */
+:root[data-outlet=heritage][data-theme=dark]{
+  --bg:#1c1511; --c-low:#241b16; --c:#2c221b; --c-high:#382c23;
+  --line:#4a3b2e; --outline:#9a8a74;
+  --ink:#f1e6d6; --mute:#cdbba3;
+  --acc:#dcb78c; --acc-c:#a9825f; --on-acc:#2e1d10; --on-acc-c:#2e1d10;
+  --sig-bg:#4a3722; --sig-ink:#ecd5b5;
+  --veg-bg:#2f3a27; --veg-ink:#c2d4ae;
+  --hot-bg:#4d2a1f; --hot-ink:#f3bca8;
+  --out-bg:#8a2a12; --out-ink:#fdf8ef;
+  --warn-bg:#2a1c17;
+  color-scheme:dark;
+}
