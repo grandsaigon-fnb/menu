@@ -1,0 +1,13 @@
+/* Màu, font từng outlet. Lounge theo quy chuẩn Stitch "Grand Saigon Nocturne" (17/12/2026). */
+:root[data-outlet=lounge]{
+  --bg:#141316; --c-low:#1c1b1e; --c:#201f22; --c-high:#2b292d;
+  --line:#4d4639; --outline:#9a8f80;
+  --ink:#e6e1e5; --mute:#d1c5b4;
+  --acc:#e8c177; --acc-c:#c8a45d; --on-acc:#402d00; --on-acc-c:#513a00;
+  --sig-bg:#55472c; --sig-ink:#ead3a9;
+  --veg-bg:#2e3b2c; --veg-ink:#bcd6ad;
+  --hot-bg:#4c2a22; --hot-ink:#f5bba9;
+  --out-bg:#93000a; --out-ink:#ffdad6;
+  --head:'Playfair Display',Georgia,serif;
+  color-scheme:dark;
+}

@@ -1,0 +1,63 @@
+cat_id,menu_id,ma_nhom,ten_vi,ten_en,trang_thai
+LNG-BF-A,LNG-BF,A,Dấu ấn Grand,Grand signatures,Hiện
+LNG-BF-B,LNG-BF,B,Miền Bắc,Northern Vietnam,Hiện
+LNG-BF-C,LNG-BF,C,Miền Trung & Tây Nguyên,Central Vietnam & Highlands,Hiện
+LNG-BF-D,LNG-BF,D,Miền Nam,Southern Vietnam,Hiện
+LNG-ASIA-A,LNG-ASIA,A,Gỏi & khai vị,Salads & starters,Hiện
+LNG-ASIA-B,LNG-ASIA,B,Súp,Soups,Hiện
+LNG-ASIA-C,LNG-ASIA,C,Cá & hải sản,Fish & seafood,Hiện
+LNG-ASIA-D,LNG-ASIA,D,Món thịt,Meat dishes,Hiện
+LNG-ASIA-E,LNG-ASIA,E,Rau & trứng,Vegetables & eggs,Hiện
+LNG-ASIA-F,LNG-ASIA,F,Canh,Vietnamese soups,Hiện
+LNG-ASIA-G,LNG-ASIA,G,"Cơm, mì & cháo","Rice, noodles & porridge",Hiện
+LNG-EU-A,LNG-EU,A,Set menu của bếp trưởng,Chef's signature set menus,Hiện
+LNG-EU-B,LNG-EU,B,Salad & khai vị,Salads & appetizers,Hiện
+LNG-EU-C,LNG-EU,C,Súp,Soups,Hiện
+LNG-EU-D,LNG-EU,D,Hải sản,Seafood,Hiện
+LNG-EU-E,LNG-EU,E,Thịt & steak,Meat & steak,Hiện
+LNG-EU-F,LNG-EU,F,Món ăn kèm,Side dishes,Hiện
+LNG-EU-G,LNG-EU,G,Mì Ý,Pasta,Hiện
+LNG-EU-H,LNG-EU,H,Pizza,Pizza,Hiện
+LNG-EU-I,LNG-EU,I,Sandwich & burger,Sandwiches & burgers,Hiện
+LNG-DES-A,LNG-DES,A,Bánh tráng miệng,Desserts,Hiện
+LNG-DES-B,LNG-DES,B,Kem chọn viên,Ice cream selection,Hiện
+LNG-DES-C,LNG-DES,C,Kem Grand Creations,Grand ice cream creations,Hiện
+LNG-TEA-A,LNG-TEA,A,Bước 1: Chọn set,Step 1: Choose your tea set,Hiện
+LNG-TEA-B,LNG-TEA,B,Bước 2: Chọn trà,Step 2: Select your tea pairing,Hiện
+LNG-DRK-A,LNG-DRK,A,Cocktail đặc trưng,Signature cocktails,Hiện
+LNG-DRK-B,LNG-DRK,B,Cocktail cổ điển,Classic cocktails,Hiện
+LNG-DRK-C,LNG-DRK,C,Mocktail & giải khát,Mocktails & refreshments,Hiện
+LNG-DRK-D,LNG-DRK,D,Bia,Beer,Hiện
+LNG-DRK-E,LNG-DRK,E,Cà phê,Coffee,Hiện
+LNG-DRK-F,LNG-DRK,F,"Matcha, sô-cô-la & milkshake","Matcha, chocolate & milkshakes",Hiện
+LNG-DRK-G,LNG-DRK,G,Trà,Tea,Hiện
+LNG-DRK-H,LNG-DRK,H,Nước ép & sinh tố,Juices & smoothies,Hiện
+LNG-DRK-I,LNG-DRK,I,Nước ngọt & nước khoáng,Soft drinks & mineral water,Hiện
+LNG-SPR-A,LNG-SPR,A,Brandy & Cognac,Brandy & Cognac,Hiện
+LNG-SPR-B,LNG-SPR,B,Whisky,Whisky,Hiện
+LNG-SPR-C,LNG-SPR,C,Vodka,Vodka,Hiện
+LNG-SPR-D,LNG-SPR,D,Rum,Rum,Hiện
+LNG-SPR-E,LNG-SPR,E,Tequila,Tequila,Hiện
+LNG-SPR-F,LNG-SPR,F,Gin,Gin,Hiện
+LNG-SPR-G,LNG-SPR,G,Apéritif & Digestif,Apéritifs & digestifs,Hiện
+LNG-SPR-H,LNG-SPR,H,Pha thêm,Add your mixer,Hiện
+LNG-WINE-A,LNG-WINE,A,Vang theo ly,Wine by the glass,Hiện
+LNG-WINE-B,LNG-WINE,B,Champagne,Champagne,Hiện
+LNG-WINE-C,LNG-WINE,C,Vang nổ,Sparkling wine,Hiện
+LNG-WINE-D,LNG-WINE,D,Vang trắng,White wine,Hiện
+LNG-WINE-E,LNG-WINE,E,Vang đỏ,Red wine,Hiện
+IRD-BF-A,IRD-BF,A,Bữa sáng kiểu Âu,Classical breakfast,Hiện
+IRD-BF-B,IRD-BF,B,Đặc sản Việt Nam,Vietnamese specialties,Hiện
+IRD-BF-C,IRD-BF,C,Lưu ý,Please note,Hiện
+IRD-FOOD-A,IRD-FOOD,A,Salad & khai vị,Salads & appetizers,Hiện
+IRD-FOOD-B,IRD-FOOD,B,Súp,Soups,Hiện
+IRD-FOOD-C,IRD-FOOD,C,Món chính,Main courses,Hiện
+IRD-FOOD-D,IRD-FOOD,D,Pizza,Pizza,Hiện
+IRD-FOOD-E,IRD-FOOD,E,Mì Ý,Pasta,Hiện
+IRD-FOOD-F,IRD-FOOD,F,Sandwich & burger,Sandwiches & burgers,Hiện
+IRD-FOOD-G,IRD-FOOD,G,"Cơm, mì & cháo","Rice, noodles & porridge",Hiện
+IRD-DRK-A,IRD-DRK,A,Cà phê & trà,Coffee & tea,Hiện
+IRD-DRK-B,IRD-DRK,B,Nước ép,Fresh fruit juice,Hiện
+IRD-DRK-C,IRD-DRK,C,Nước ngọt & nước khoáng,Soft drinks & mineral water,Hiện
+IRD-DRK-D,IRD-DRK,D,Bia,Beer,Hiện
+IRD-DRK-E,IRD-DRK,E,Vang theo ly,Wine by the glass,Hiện
