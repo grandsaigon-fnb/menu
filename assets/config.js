@@ -30,7 +30,7 @@ window.MENU_CONFIG = {
   /* vi, en: cột *_vi, *_en trong các tab chính. Ngôn ngữ khác: lấy từ tab DICH, thiếu thì hiện tiếng Anh. */
   langs: ['vi', 'en', 'zh', 'ja', 'fr', 'hi'],
   langNames: { vi: 'Tiếng Việt', en: 'English', zh: '中文', ja: '日本語', fr: 'Français', hi: 'हिन्दी' },
-  langShort: { vi: 'VI', en: 'EN', zh: '中文', ja: '日本語', fr: 'FR', hi: 'हिन्दी' },
+  langShort: { vi: 'VI', en: 'EN', zh: '中文', ja: '日本', fr: 'FR', hi: 'HI' },
   fallbackLang: 'en',
   timeZone: 'Asia/Ho_Chi_Minh',  // giờ phục vụ tính theo giờ Việt Nam, bất kể máy khách cài múi giờ nào
   sampleNotice: false,          // tắt khi dùng dữ liệu thật

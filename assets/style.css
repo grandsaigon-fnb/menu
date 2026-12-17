@@ -13,9 +13,9 @@ header.top .wrap{display:flex;align-items:flex-start;justify-content:space-betwe
 .logo{width:48px;height:48px;border-radius:8px;flex:none}
 .brand p{margin:0 0 4px;color:var(--acc);font-size:13px;font-weight:500;letter-spacing:.06em;text-transform:uppercase}
 .brand h1{font:600 clamp(24px,6.4vw,34px)/1.15 var(--head);margin:0;letter-spacing:-.25px;text-wrap:balance}
-.ctl{display:flex;gap:8px;flex:none;margin-top:4px}
-.pill{display:inline-flex;align-items:center;gap:6px;min-height:44px;padding:0 14px;border:1px solid var(--line);border-radius:999px;background:var(--c);color:var(--ink);font-weight:600;font-size:15px;cursor:pointer;transition:background .12s ease-out}
-.pill.icon{width:44px;padding:0;justify-content:center}
+.ctl{display:flex;gap:6px;flex:none;margin-top:4px}
+.pill{display:inline-flex;align-items:center;gap:5px;min-height:42px;padding:0 12px;border:1px solid var(--line);border-radius:999px;background:var(--c);color:var(--ink);font-weight:600;font-size:15px;cursor:pointer;transition:background .12s ease-out}
+.pill.icon{width:42px;padding:0;justify-content:center}
 .pill svg.i{color:var(--acc)}
 .pill:active{background:var(--c-high)}
 :root[data-theme=dark] .pill .sun,:root[data-theme=light] .pill .moon{display:none}
