@@ -8,6 +8,7 @@ Menu điện tử quét QR song ngữ Việt/Anh của Hotel Grand Saigon. Web t
 | Heritage 1930 Cafe | https://grandsaigon-fnb.github.io/menu/heritage/  |
 | In-Room Dining | https://grandsaigon-fnb.github.io/menu/ird/  |
 | Menu Tiệc - Tiệc cưới | https://grandsaigon-fnb.github.io/menu/tiec/ |
+| Menu Tiệc Buffet | https://grandsaigon-fnb.github.io/menu/buffet/ |
 
 ## Thư mục
 
@@ -35,6 +36,14 @@ SET (25 set + 3 gói khai vị), SET_MON (món trong từng set). Bản chép CS
 Khi publish workbook, dán link CSV của 5 tab vào `TIEC.sheet` đầu file `assets/tiec.js`.
 Ảnh: chép vào Drive `Goc/Tiec`, tên file = mã món hoặc mã set (xem mục Ảnh món).
 Phần "Thực đơn của bạn" chỉ tính giá ước tính để tham khảo: không đặt món, không thanh toán, không phải báo giá.
+
+## Menu Tiệc Buffet (/buffet/)
+
+Chung workbook `GrandSaigon_Tiec_Data`, thêm 2 tab: BUFFET_MENU (8 menu, giá VNĐ++/khách, trạng thái Hiện/Ẩn)
+và BUFFET_MON (món theo nhóm A–O của từng menu; cột nhom_vi là tên nhóm hiện trên web). THAM_SO có các dòng `buffet_*`
+(tên trang, khách tối thiểu, tuổi miễn phí, tỷ lệ giá trẻ em, ghi chú); phí phục vụ, VAT, hotline dùng chung với tiệc bàn.
+Menu cố định, khách chỉ xem và ước tính giá theo số người lớn / trẻ em. Bản chép CSV ở `data/buffet/`.
+Ảnh menu: Drive `Goc/Tiec`, tên file = mã menu (vd `BF700_01.jpg`). Nút "Tiệc bàn | Tiệc Buffet" chỉ nối 2 trang tiệc.
 
 ## Ảnh món (tự động từ Google Drive)
 

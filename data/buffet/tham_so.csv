@@ -1,0 +1,25 @@
+khoa,gia_tri,mo_ta
+ten_trang_vi,Menu Tiệc - Tiệc Cưới,Tên hiện trên đầu trang (tiếng Việt)
+ten_trang_en,Banquet & Wedding Menu,Tên hiện trên đầu trang (tiếng Anh)
+so_khach_moi_ban,10,"Số khách cho 1 bàn, giá món tính theo bàn này"
+phi_phuc_vu,5%,"Phí phục vụ, ghi dạng 5%. Để trống thì web ghi giá chưa gồm phí phục vụ"
+vat,10%,"Thuế VAT, ghi dạng 8% hoặc 10%. Để trống thì web ghi giá chưa gồm VAT"
+so_ban_toi_thieu,5,Số bàn tối thiểu. Để trống là không giới hạn
+hotline,,"Số điện thoại hoặc máy lẻ bộ phận tiệc, hiện ở cuối trang và nút gọi"
+ghi_chu_vi,,"Lưu ý thêm cho khách (tiếng Việt), không bắt buộc"
+ghi_chu_en,,"Lưu ý thêm cho khách (tiếng Anh), không bắt buộc"
+nhom_khai_vi_lanh,BQT-B,"Mã nhóm Khai vị lạnh (tab NHOM), dùng cho gói khai vị"
+nhom_khai_vi_nong,BQT-C,"Mã nhóm Khai vị nóng (tab NHOM), dùng cho gói khai vị"
+buffet_ten_trang_vi,Menu Tiệc Buffet,BUFFET: tên hiện trên đầu trang /buffet/ (tiếng Việt)
+buffet_ten_trang_en,,BUFFET: tên đầu trang (tiếng Anh). Để trống thì hiện tên tiếng Việt
+buffet_khach_toi_thieu,50,"BUFFET: số khách người lớn trả phí tối thiểu. Ít hơn thì web không hiện giá, mời khách liên hệ"
+buffet_tuoi_mien_phi,6,BUFFET: trẻ dưới tuổi này miễn phí
+buffet_mien_phi_moi_nguoi_lon,1,BUFFET: số trẻ miễn phí tối đa cho 1 khách người lớn trả phí
+buffet_tuoi_nguoi_lon,12,BUFFET: từ tuổi này tính 100% giá người lớn
+buffet_ty_le_tre_em,70%,BUFFET: tỷ lệ giá cho trẻ từ tuổi miễn phí đến dưới tuổi người lớn
+buffet_ghi_chu_vi,"Giá tính bằng VNĐ++/khách, chưa bao gồm phí phục vụ và thuế GTGT theo quy định hiện hành.
+Áp dụng cho tiệc từ 50 khách người lớn trả phí trở lên.
+Trẻ em dưới 06 tuổi: miễn phí, tối đa 01 trẻ em miễn phí/01 khách người lớn trả phí. Trẻ em từ đủ 06 tuổi đến dưới 12 tuổi: 70% giá Buffet người lớn. Trẻ em từ đủ 12 tuổi trở lên: 100% giá Buffet người lớn. Trẻ em được tính theo độ tuổi tại ngày tổ chức tiệc.
+Menu cũng áp dụng cho dịch vụ Outside Catering; chi phí vận chuyển, nhân sự, trang thiết bị, dụng cụ, set-up tại địa điểm bên ngoài Khách sạn được báo giá riêng.
+Khách muốn đổi món, bổ sung món hoặc nâng cấp nguyên liệu, vui lòng liên hệ bộ phận tiệc.","BUFFET: lưu ý cho khách (tiếng Việt), chép từ tờ trình mục II-III, anh sửa câu chữ tuỳ ý"
+buffet_ghi_chu_en,,BUFFET: lưu ý cho khách (tiếng Anh). Để trống thì hiện bản tiếng Việt

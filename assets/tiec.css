@@ -164,3 +164,30 @@ footer a{color:var(--acc);font-weight:600}
   .build{display:grid;grid-template-columns:1.3fr 1fr;gap:24px;align-items:start}
   .build .side{position:sticky;top:72px}
 }
+
+/* Nút chuyển Tiệc bàn | Tiệc Buffet (chỉ nối 2 trang tiệc) */
+.switch{flex-basis:100%;display:inline-flex;max-width:max-content;padding:3px;border:1px solid var(--line);border-radius:999px;background:var(--c)}
+.switch a{display:inline-flex;align-items:center;min-height:40px;padding:0 16px;border-radius:999px;color:var(--mute);font-size:14px;font-weight:600;text-decoration:none;white-space:nowrap}
+.switch a[aria-current=page]{background:var(--acc);color:var(--on-acc)}
+
+/* Trang Buffet */
+.pre{white-space:pre-line}
+.bmenus{display:grid;gap:16px}
+.groups{margin:0;padding:4px 16px 8px;flex:1}
+.groups h4{margin:14px 0 2px;color:var(--acc);font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase}
+.groups ul{list-style:none;margin:0;padding:0}
+.groups li{padding:5px 0;border-bottom:1px dashed var(--line);font-weight:500}
+.groups li:last-child{border-bottom:0}
+.groups li small{display:block;color:var(--outline);font-size:13px;font-weight:400}
+.set.on{border-color:var(--acc);box-shadow:0 0 0 1px var(--acc)}
+.cnt{display:grid;gap:12px}
+.cnt .row > div:first-child{flex:1}
+.cnt .row b{display:block;font-weight:500}
+.cnt .row small{display:block;color:var(--outline);font-size:13px}
+.msel{width:100%;min-height:46px;padding:0 12px;border:1px solid var(--line);border-radius:10px;background:var(--c);color:var(--ink);font-size:15px}
+.stop{margin:12px 0 0;padding:10px 12px;border-radius:10px;background:var(--warn-bg);color:var(--warn);font-size:14px}
+@media (min-width:720px){ .bmenus{grid-template-columns:repeat(2,1fr)} }
+@media (min-width:1100px){
+  .bf{display:grid;grid-template-columns:1.6fr 1fr;gap:24px;align-items:start}
+  .bf .side{position:sticky;top:84px}
+}
