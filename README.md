@@ -16,7 +16,8 @@ index.html        trang giới thiệu chung
 lounge/           trang menu Rooftop Grand Lounge
 assets/           app.js (đọc dữ liệu, hiển thị), config.js (link Sheet, cài đặt), style.css, themes.css
 data/             bản chép CSV từ Google Sheet: dùng tạm khi Sheet chưa publish, về sau làm dự phòng
-images/           ảnh món .webp (tên file ghi ở cột "anh" trong Sheet)
+images/           logo; mon/ và tiec/ = ảnh món .webp tự đồng bộ từ Drive; anh.json = danh sách ảnh
+scripts/          dong_bo_anh.py: bộ đồng bộ ảnh (chạy bằng .github/workflows/dong-bo-anh.yml)
 qr/               mã QR từng outlet (.svg để in, .png), qr/index.html = thẻ A6 để in
 ```
 
@@ -32,5 +33,15 @@ Dữ liệu ở workbook Google Sheet riêng `GrandSaigon_Tiec_Data` (không chu
 THAM_SO (phí phục vụ, VAT, số bàn tối thiểu, hotline), NHOM (nhóm A–K), MON (món lẻ, giá / bàn 10 khách),
 SET (25 set + 3 gói khai vị), SET_MON (món trong từng set). Bản chép CSV ở `data/tiec/`.
 Khi publish workbook, dán link CSV của 5 tab vào `TIEC.sheet` đầu file `assets/tiec.js`.
-Ảnh: ghi tên file .webp vào cột `anh` (tab MON cho món, tab SET cho set), đặt file vào `images/tiec/`.
+Ảnh: chép vào Drive `Goc/Tiec`, tên file = mã món hoặc mã set (xem mục Ảnh món).
 Phần "Thực đơn của bạn" chỉ tính giá ước tính để tham khảo: không đặt món, không thanh toán, không phải báo giá.
+
+## Ảnh món (tự động từ Google Drive)
+
+Chép ảnh vào Drive `Grand Saigon QR Menu/03_Hinh anh mon/Goc/<menu>` (Lounge, IRD, Heritage, Tiec),
+đặt tên file bằng mã món hoặc mã set, ví dụ `LNG-ASIA-001.jpg`, `TOPAZ-01.png`. Nhận jpg, png, webp, heic.
+Cứ 30 phút, GitHub Action "Đồng bộ ảnh món từ Drive" lấy ảnh mới hoặc đã thay, thu nhỏ tối đa 1200px,
+đổi sang WebP, ghi vào `images/mon/` (trang outlet) hoặc `images/tiec/` và cập nhật `images/anh.json`.
+Ảnh xoá khỏi Drive thì gỡ khỏi web. Muốn chạy ngay: tab Actions → Đồng bộ ảnh món từ Drive → Run workflow.
+Web tự tìm ảnh theo mã món, không cần điền cột `anh`; nếu cột `anh` có ghi tên file thì ưu tiên file đó.
+Cần secret `GOOGLE_SA_KEY` (khoá JSON của tài khoản máy Google, được chia sẻ thư mục `Goc` quyền Người xem).

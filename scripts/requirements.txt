@@ -1,0 +1,4 @@
+google-auth==2.*
+requests==2.*
+pillow==11.*
+pillow-heif==1.*
