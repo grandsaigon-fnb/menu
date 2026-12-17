@@ -5,8 +5,8 @@ Menu điện tử quét QR song ngữ Việt/Anh của Hotel Grand Saigon. Web t
 | Outlet | Link |
 | --- | --- |
 | Rooftop Grand Lounge | https://grandsaigon-fnb.github.io/menu/lounge/ |
-| Heritage 1930 Cafe | https://grandsaigon-fnb.github.io/menu/heritage/ (chưa làm) |
-| In-Room Dining | https://grandsaigon-fnb.github.io/menu/ird/ (chưa làm) |
+| Heritage 1930 Cafe | https://grandsaigon-fnb.github.io/menu/heritage/  |
+| In-Room Dining | https://grandsaigon-fnb.github.io/menu/ird/  |
 
 ## Thư mục
 
@@ -16,6 +16,7 @@ lounge/           trang menu Rooftop Grand Lounge
 assets/           app.js (đọc dữ liệu, hiển thị), config.js (link Sheet, cài đặt), style.css, themes.css
 data/             bản chép CSV từ Google Sheet: dùng tạm khi Sheet chưa publish, về sau làm dự phòng
 images/           ảnh món .webp (tên file ghi ở cột "anh" trong Sheet)
+qr/               mã QR từng outlet (.svg để in, .png), qr/index.html = thẻ A6 để in
 ```
 
 ## Dữ liệu
