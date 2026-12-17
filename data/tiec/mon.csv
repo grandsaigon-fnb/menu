@@ -1,218 +1,218 @@
-item_id,cat_id,thu_tu,ten_vi,ten_en,mo_ta_vi,mo_ta_en,gia,nhan,trang_thai
-BQT-A01,BQT-A,1,BÁNH XẾP NHÂN THỊT CHIÊN,Crispy Fried Meat Dumplings,,,500000,,Đang bán
-BQT-A02,BQT-A,2,BÁNH MÌ BƠ TỎI,Garlic Butter Bread,,,500000,,Đang bán
-BQT-A03,BQT-A,3,BÁNH SANDWICH PHÔ MAI,Cheese Sandwiches,,,500000,,Đang bán
-BQT-A04,BQT-A,4,BÁNH TART THỊT HEO XÔNG KHÓI,Smoked Pork Tartlets,,,500000,,Đang bán
-BQT-A05,BQT-A,5,BÁNH CROISSANT DĂM BÔNG SỐT MAYONNAISE,Ham Croissants with Mayonnaise,,,500000,,Đang bán
-BQT-A06,BQT-A,6,BÁNH TART DĂM BÔNG,Ham Tartlets,,,500000,,Đang bán
-BQT-A07,BQT-A,7,PIZZA DĂM BÔNG,Ham Pizza,,,500000,,Đang bán
-BQT-A08,BQT-A,8,BÁNH CROISSANT BÒ,Beef Croissants,,,500000,,Đang bán
-BQT-A09,BQT-A,9,BÁNH PATE CHOUX,Savory Meat Puff Pastry (Pâté Chaud),,,500000,,Đang bán
-BQT-A10,BQT-A,10,BÁNH CROISSANT CUỘN PHÔ MAI,Cheese-Filled Croissant Rolls,,,500000,,Đang bán
-BQT-A11,BQT-A,11,XÚC XÍCH CUỘN,Sausage Rolls,,,500000,,Đang bán
-BQT-A12,BQT-A,12,PIZZA HẢI SẢN,Seafood Pizza,,,700000,,Đang bán
-BQT-A13,BQT-A,13,BÁNH TART HẢI SẢN,Seafood Tartlets,,,700000,,Đang bán
-BQT-A14,BQT-A,14,BÁNH TART CUA,Crab Tartlets,,,700000,,Đang bán
-BQT-B01,BQT-B,1,GỎI GÀ NƯỚNG DƯA LEO,Grilled Chicken and Cucumber Salad,,,800000,,Đang bán
-BQT-B02,BQT-B,2,GỎI GÀ CỦ SEN,Chicken and Lotus Root Salad,,,800000,,Đang bán
-BQT-B03,BQT-B,3,GỎI SỨA TỨ XUYÊN,Sichuan-Style Jellyfish Salad,,,800000,,Đang bán
-BQT-B04,BQT-B,4,GỎI XOÀI TÔM TƯƠI,Green Mango Salad with Fresh Shrimp,,,900000,,Đang bán
-BQT-B05,BQT-B,5,GỎI BẠCH TUỘC NHẬT DƯA CHUA,Japanese Octopus and Pickled Vegetable Salad,,,900000,,Đang bán
-BQT-B06,BQT-B,6,XÀ LÁCH TRÁI CÂY TÔM,Shrimp and Fruit Salad,,,900000,,Đang bán
-BQT-B07,BQT-B,7,GỎI VỊT QUAY,Roast Duck Salad,,,1000000,,Đang bán
-BQT-B08,BQT-B,8,GỎI BÔNG CẢI TÔM HẠT ĐIỀU,Broccoli Salad with Shrimp and Cashews,,,1000000,,Đang bán
-BQT-B09,BQT-B,9,GỎI CỦ HỦ DỪA TÔM THỊT,Coconut Heart Salad with Shrimp and Pork,,,1200000,,Đang bán
-BQT-B10,BQT-B,10,GỎI BÒ SUNG TÚC,"Beef Salad, Sung Tuc Style",,,1200000,,Đang bán
-BQT-B11,BQT-B,11,GỎI CẢI MẦM THỊT BÒ,Beef and Microgreens Salad,,,1200000,,Đang bán
-BQT-B12,BQT-B,12,CẢI NON TRỘN THỊT BÊ,Young Greens and Veal Salad,,,1200000,,Đang bán
-BQT-B13,BQT-B,13,GỎI NGÓ SEN TÔM THỊT,Lotus Stem Salad with Shrimp and Pork,,,1200000,,Đang bán
-BQT-B14,BQT-B,14,GỎI HẢI SẢN CHUA CAY KIỂU THÁI,Thai-Style Spicy and Sour Seafood Salad,,,1400000,,Đang bán
-BQT-B15,BQT-B,15,GỎI BƯỞI HẢI SẢN,Pomelo and Seafood Salad,,,1400000,,Đang bán
-BQT-B16,BQT-B,16,GỎI TÔM CÀNG,River Prawn Salad,,,1400000,,Đang bán
-BQT-B17,BQT-B,17,GỎI NGŨ SẮC,Five-Color Salad,,,1600000,,Đang bán
-BQT-B18,BQT-B,18,GỎI MỰC KIỂU THÁI,Thai-Style Squid Salad,,,1600000,,Đang bán
-BQT-C01,BQT-C,1,GÀ CHIÊN GIÒN SỐT PHÔ MAI,Crispy Chicken with Cheese Sauce,,,800000,,Đang bán
-BQT-C02,BQT-C,2,GÀ LĂN MÈ,Sesame-Crusted Chicken,,,800000,,Đang bán
-BQT-C03,BQT-C,3,GÀ XÀO HẠT ĐIỀU,Stir-Fried Chicken with Cashews,,,800000,,Đang bán
-BQT-C04,BQT-C,4,SÒ ĐIỆP CHIÊN GIÒN SỐT COCKTAIL,Crispy Scallops with Cocktail Sauce,,,800000,,Đang bán
-BQT-C05,BQT-C,5,TÔM CHIÊN CỐM,Crispy Shrimp Coated in Green Rice Flakes,,,900000,,Đang bán
-BQT-C06,BQT-C,6,CÁ CHẼM CHIÊN GIÒN SỐT COCKTAIL,Crispy Sea Bass with Cocktail Sauce,,,900000,,Đang bán
-BQT-C07,BQT-C,7,CHẠO TÔM,Grilled Shrimp Paste on Sugarcane,,,900000,,Đang bán
-BQT-C08,BQT-C,8,TÔM CHIÊN HẠNH NHÂN,Almond-Crusted Shrimp,,,900000,,Đang bán
-BQT-C09,BQT-C,9,RAU CỦ CUỘN THỊT BA RỌI XÔNG KHÓI,Vegetables Wrapped in Smoked Pork Belly,,,900000,,Đang bán
-BQT-C10,BQT-C,10,PHƯỢNG HOÀNG TẢO BIỂN,Phoenix-Style Seaweed,,,900000,,Đang bán
-BQT-C11,BQT-C,11,SÒ ĐIỆP SONG LONG,Song Long Scallops,,,900000,,Đang bán
-BQT-C12,BQT-C,12,NEM NƯỚNG,Vietnamese Grilled Pork Sausages,,,900000,,Đang bán
-BQT-C13,BQT-C,13,CHẢ GIÒ GRAND,Grand-Style Crispy Spring Rolls,,,1000000,,Đang bán
-BQT-C14,BQT-C,14,HÀO NƯỚNG PHÔ MAI,Baked Oysters with Cheese,,,1000000,,Đang bán
-BQT-C15,BQT-C,15,CHẢ GIÒ VỊT QUAY TỨ XUYÊN,Sichuan-Style Roast Duck Spring Rolls,,,1000000,,Đang bán
-BQT-C16,BQT-C,16,CHẢ GIÒ HẢI SẢN TRÁI CÂY,Seafood and Fruit Spring Rolls,,,1200000,,Đang bán
-BQT-C17,BQT-C,17,CHẢ GIÒ TÔM CUA,Shrimp and Crab Spring Rolls,,,1200000,,Đang bán
-BQT-C18,BQT-C,18,BÒ LỤI,Grilled Beef Skewers,,,1200000,,Đang bán
-BQT-C19,BQT-C,19,CÀNG CUA BÁCH HOA,Bach Hoa Stuffed Crab Claws,,,1200000,,Đang bán
-BQT-C20,BQT-C,20,THANH CUA SỐT MAYONNAISE,Crab Sticks with Mayonnaise,,,1200000,,Đang bán
-BQT-C21,BQT-C,21,NEM RÁN CUA BỂ,Hanoi-Style Sea Crab Spring Rolls,,,1200000,,Đang bán
-BQT-C22,BQT-C,22,MỰC CHIÊN GIÒN SỐT Ô LIU ĐEN,Crispy Squid with Black Olive Sauce,,,1600000,,Đang bán
-BQT-C23,BQT-C,23,CHẢ MỰC THÌ LÀ,Dill-Flavored Squid Cakes,,,1600000,,Đang bán
-BQT-C24,BQT-C,24,CHẢ MỰC HẠ LONG,Ha Long Squid Cakes,,,1600000,,Đang bán
-BQT-C25,BQT-C,25,MỰC CHIÊN HẠNH NHÂN,Almond-Crusted Squid,,,1600000,,Đang bán
-BQT-D01,BQT-D,1,SÚP TAM TƠ,Three-Shred Soup,,,800000,,Đang bán
-BQT-D02,BQT-D,2,SÚP GÀ NẤM,Chicken and Mushroom Soup,,,800000,,Đang bán
-BQT-D03,BQT-D,3,SÚP CUA NẤM BÀO NGƯ,Crab and Oyster Mushroom Soup,,,800000,,Đang bán
-BQT-D04,BQT-D,4,SÚP CUA BẮP NON,Crab and Baby Corn Soup,,,800000,,Đang bán
-BQT-D05,BQT-D,5,SÚP CUA TÓC TIÊN,Crab and Black Moss Soup,,,800000,,Đang bán
-BQT-D06,BQT-D,6,SÚP GÀ SÂM HOA KỲ,Chicken and American Ginseng Soup,,,800000,,Đang bán
-BQT-D07,BQT-D,7,SÚP SÒ ĐIỆP MĂNG TÂY,Scallop and Asparagus Soup,,,800000,,Đang bán
-BQT-D08,BQT-D,8,SÚP CUA TUYẾT NHĨ,Crab and Snow Fungus Soup,,,800000,,Đang bán
-BQT-D09,BQT-D,9,SÚP CUA MĂNG TÂY TƯƠI,Crab and Fresh Asparagus Soup,,,800000,,Đang bán
-BQT-D10,BQT-D,10,SÚP HẢI SÂM BÀO NGƯ,Sea Cucumber and Abalone Soup,,,900000,,Đang bán
-BQT-D11,BQT-D,11,SÚP CUA SÒ ĐIỆP,Crab and Scallop Soup,,,900000,,Đang bán
-BQT-D12,BQT-D,12,SÚP CUA BÀO NGƯ,Crab and Abalone Soup,,,900000,,Đang bán
-BQT-D13,BQT-D,13,SÚP CUA SÒ ĐIỆP ĐÔNG CÔ,"Crab, Scallop and Shiitake Mushroom Soup",,,1000000,,Đang bán
-BQT-D14,BQT-D,14,SÚP CUA BÀO NGƯ NẤM,"Crab, Abalone and Mushroom Soup",,,1000000,,Đang bán
-BQT-D15,BQT-D,15,SÚP HẢI SẢN NẤM LINH CHI,Seafood and Reishi Mushroom Soup,,,1400000,,Đang bán
-BQT-D16,BQT-D,16,SÚP HẢI SẢN NẤM BÀO NGƯ,Seafood and Oyster Mushroom Soup,,,1400000,,Đang bán
-BQT-D17,BQT-D,17,SÚP HẢI SẢN RONG BIỂN NHẬT,Seafood Soup with Japanese Seaweed,,,1400000,,Đang bán
-BQT-D18,BQT-D,18,SÚP HẢI SẢN MĂNG TÂY,Seafood and Asparagus Soup,,,1400000,,Đang bán
-BQT-D19,BQT-D,19,SÚP HẢI SẢN BÀO NGƯ,Seafood and Abalone Soup,,,1600000,,Đang bán
-BQT-D20,BQT-D,20,SÚP TÔM HÙM HẢI SẢN,Lobster and Seafood Soup,,,2800000,,Đang bán
-BQT-D21,BQT-D,21,SÚP VI CÁ BÀO NGƯ,Shark Fin and Abalone Soup,,,3800000,,Đang bán
-BQT-D22,BQT-D,22,SÚP VI CÁ CUA,Shark Fin and Crab Soup,,,3800000,,Đang bán
-BQT-D23,BQT-D,23,SÚP VI CÁ BÀO NGƯ HẢI SÂM,"Shark Fin, Abalone and Sea Cucumber Soup",,,4000000,,Đang bán
-BQT-E01,BQT-E,1,CÁ CHẼM PHI LÊ HẤP HÀNH GỪNG,Steamed Sea Bass Fillet with Ginger and Spring Onion,,,1200000,,Đang bán
-BQT-E02,BQT-E,2,CÁ CHẼM PHI LÊ CHIÊN GIÒN SỐT TAM SẮC HỒNG PHÚC,Crispy Sea Bass Fillet with Three-Color Hong Phuc Sauce,,,1200000,,Đang bán
-BQT-E03,BQT-E,3,CÁ CHẼM PHI LÊ HẤP HỒNG KÔNG,Hong Kong-Style Steamed Sea Bass Fillet,,,1200000,,Đang bán
-BQT-E04,BQT-E,4,CÁ CHẼM PHI LÊ HẤP NGŨ LIỄU,Steamed Sea Bass Fillet with Five-Vegetable Sauce,,,1200000,,Đang bán
-BQT-E05,BQT-E,5,CÁ CHẼM PHI LÊ CHIÊN GIÒN SỐT CHUA NGỌT,Crispy Sea Bass Fillet with Sweet and Sour Sauce,,,1200000,,Đang bán
-BQT-E06,BQT-E,6,CÁ CHẼM PHI LÊ CHIÊN GIÒN SỐT CHANH DÂY,Crispy Sea Bass Fillet with Passion Fruit Sauce,,,1200000,,Đang bán
-BQT-E07,BQT-E,7,CÁ CHẼM PHI LÊ CHIÊN GIÒN SỐT THƠM,Crispy Sea Bass Fillet with Pineapple Sauce,,,1200000,,Đang bán
-BQT-E08,BQT-E,8,CÁ CHẼM PHI LÊ HẤP TRIỀU CHÂU,Teochew-Style Steamed Sea Bass Fillet,,,1200000,,Đang bán
-BQT-E09,BQT-E,9,CUA LỘT RANG MUỐI ỚT,Soft-Shell Crab Tossed with Chili Salt,,,1200000,,Đang bán
-BQT-E10,BQT-E,10,CUA LỘT RANG TIÊU,Soft-Shell Crab Tossed with Pepper,,,1200000,,Đang bán
-BQT-E11,BQT-E,11,CUA LỘT KIM SA,Golden Salted-Egg Soft-Shell Crab,,,1200000,,Đang bán
-BQT-E12,BQT-E,12,CUA LỘT CHIÊN GIÒN SỐT XÍ MUỘI,Crispy Soft-Shell Crab with Plum Sauce,,,1200000,,Đang bán
-BQT-E13,BQT-E,13,TÔM SÚ SỐT SAMBAL CHILLI,Tiger Prawns with Sambal Chili Sauce,,,1200000,,Đang bán
-BQT-E14,BQT-E,14,TÔM SÚ HOÀNG KIM,Golden Tiger Prawns,,,1200000,,Đang bán
-BQT-E15,BQT-E,15,TÔM SÚ HẤP THƯỢNG UYỂN,Royal-Style Steamed Tiger Prawns,,,1200000,,Đang bán
-BQT-E16,BQT-E,16,TÔM SÚ HẤP TRÁI DỪA,Tiger Prawns Steamed in Young Coconut,,,1200000,,Đang bán
-BQT-E17,BQT-E,17,TÔM SÚ SỐT SINGAPORE,Singapore-Style Tiger Prawns,,,1200000,,Đang bán
-BQT-E18,BQT-E,18,TỔ CHIM HẢI SẢN UYÊN ƯƠNG,Seafood Duo in a Crispy Bird's Nest Basket,,,1400000,,Đang bán
-BQT-E19,BQT-E,19,CÁ MÚ HẤP HÀNH GỪNG THƯỢNG HẠNG,Premium Steamed Grouper with Ginger and Spring Onion,,,1600000,,Đang bán
-BQT-E20,BQT-E,20,CÁ MÚ HẤP HỒNG KÔNG,Hong Kong-Style Steamed Grouper,,,1600000,,Đang bán
-BQT-E21,BQT-E,21,CÁ TẦM NƯỚNG MUỐI HỒNG,Grilled Sturgeon with Pink Salt,,,1800000,,Đang bán
-BQT-E22,BQT-E,22,CÁ TẦM NƯỚNG MUỐI ỚT,Grilled Sturgeon with Chili Salt,,,1800000,,Đang bán
-BQT-E23,BQT-E,23,CÁ LING NEW ZEALAND ÁP CHẢO SỐT BƠ CHANH,Pan-Seared New Zealand Ling Fish with Lemon Butter Sauce,,,1800000,,Đang bán
-BQT-E24,BQT-E,24,CÁ LING NZ ÁP CHẢO SỐT TERIYAKI,Pan-Seared New Zealand Ling Fish with Teriyaki Sauce,,,1800000,,Đang bán
-BQT-E25,BQT-E,25,TÔM CÀNG SỐT SAMBAL CHILLI,River Prawns with Sambal Chili Sauce,,,2200000,,Đang bán
-BQT-E26,BQT-E,26,TÔM CÀNG HOÀNG KIM,Golden River Prawns,,,2200000,,Đang bán
-BQT-E27,BQT-E,27,TÔM CÀNG HẤP THƯỢNG UYỂN,Royal-Style Steamed River Prawns,,,2200000,,Đang bán
-BQT-E28,BQT-E,28,TÔM CÀNG HẤP TRÁI DỪA,River Prawns Steamed in Young Coconut,,,2400000,,Đang bán
-BQT-E29,BQT-E,29,TÔM CÀNG SỐT SINGAPORE,Singapore-Style River Prawns,,,2400000,,Đang bán
-BQT-E30,BQT-E,30,CÁ HỒI NA UY ÁP CHẢO SỐT CHANH DÂY,Pan-Seared Norwegian Salmon with Passion Fruit Sauce,,,2400000,,Đang bán
-BQT-E31,BQT-E,31,CÁ HỒI NA UY ĐÚT LÒ PHÔ MAI MĂNG TÂY NƯỚNG,Cheese-Baked Norwegian Salmon with Grilled Asparagus,,,2600000,,Đang bán
-BQT-E32,BQT-E,32,CÁ MÚ TƯỢNG HẤP XÌ DẦU THƯỢNG HẠNG,Premium Steamed Giant Grouper with Soy Sauce,,,4200000,,Đang bán
-BQT-E33,BQT-E,33,TÔM HÙM ĐÚT LÒ PHÔ MAI - KHOAI TÂY MÚI CAU,Cheese-Baked Lobster with Potato Wedges,,,5000000,,Đang bán
-BQT-E34,BQT-E,34,CÁ TUYẾT ÁP CHẢO SỐT NẤM TRUFFLE,Pan-Seared Cod with Truffle Mushroom Sauce,,,5000000,,Đang bán
-BQT-F01,BQT-F,1,ĐÙI GÀ RÔ TI - BÁNH BAO CHIÊN,Roasted Chicken Leg with Fried Steamed Buns,,,1000000,,Đang bán
-BQT-F02,BQT-F,2,GÀ HẤP CẢI BẸ XANH,Steamed Chicken with Mustard Greens,,,1000000,,Đang bán
-BQT-F03,BQT-F,3,GÀ HẦM THƯỢNG UYỂN,Royal-Style Braised Chicken,,,1000000,,Đang bán
-BQT-F04,BQT-F,4,GÀ SỐT MẮM NHĨ - XÔI NGŨ SẮC,Chicken with Premium Fish Sauce and Five-Color Sticky Rice,,,1000000,,Đang bán
-BQT-F05,BQT-F,5,GÀ QUAY XÔI CHIÊN PHỒNG,Roast Chicken with Crispy Puffed Sticky Rice,,,1000000,,Đang bán
-BQT-F06,BQT-F,6,GÀ QUAY SỐT DÂU - BÁNH BAO,Roast Chicken with Strawberry Sauce and Steamed Buns,,,1000000,,Đang bán
-BQT-F07,BQT-F,7,GÀ TIỀM CHUỖI NGỌC - BÁNH MÌ,Chuoi Ngoc-Style Double-Boiled Chicken with Bread,,,1000000,,Đang bán
-BQT-F08,BQT-F,8,GÀ TIỀM NHỒI NGŨ QUẢ - BÁNH MÌ,"Double-Boiled Chicken Stuffed with Five Fruits, Served with Bread",,,1000000,,Đang bán
-BQT-F09,BQT-F,9,VỊT CHIÊN GIÒN SỐT CHANH DÂY,Crispy Duck with Passion Fruit Sauce,,,1000000,,Đang bán
-BQT-F10,BQT-F,10,CÀ RI GÀ - BÁNH MÌ,Chicken Curry with Bread,,,1200000,,Đang bán
-BQT-F11,BQT-F,11,GÀ NẤU PATÉ - BÁNH MÌ,"Chicken Braised with Pâté, Served with Bread",,,1200000,,Đang bán
-BQT-F12,BQT-F,12,GÀ NẤU TIÊU XANH - BÁNH MÌ,"Chicken Braised with Green Peppercorns, Served with Bread",,,1200000,,Đang bán
-BQT-F13,BQT-F,13,VỊT QUAY - BÁNH BAO,Roast Duck with Steamed Buns,,,1600000,,Đang bán
-BQT-F14,BQT-F,14,BỒ CÂU QUAY - BÁNH BAO,Roast Pigeon with Steamed Buns,,,2000000,,Đang bán
-BQT-G01,BQT-G,1,SƯỜN NON NẤU PATÉ - BÁNH MÌ,"Pork Ribs Braised with Pâté, Served with Bread",,,1200000,,Đang bán
-BQT-G02,BQT-G,2,GIÒ HEO HẦM SỐT TÓC TIÊN ĐÔNG CÔ,Braised Pork Knuckle with Black Moss and Shiitake Sauce,,,1200000,,Đang bán
-BQT-G03,BQT-G,3,SƯỜN NON HẦM ĐẬU NGỰ - BÁNH MÌ,"Pork Ribs Braised with Lima Beans, Served with Bread",,,1200000,,Đang bán
-BQT-G04,BQT-G,4,SƯỜN NON NƯỚNG BBQ - KHOAI TÂY,Barbecue Pork Ribs with Potatoes,,,1200000,,Đang bán
-BQT-G05,BQT-G,5,SƯỜN NON SỐT TƯƠNG ỚT MỸ - KHOAI TÂY,Pork Ribs with American-Style Chili Sauce and Potatoes,,,1200000,,Đang bán
-BQT-G06,BQT-G,6,SƯỜN NON NẤU RƯỢU VANG - BÁNH MÌ,Red Wine-Braised Pork Ribs with Bread,,,1400000,,Đang bán
-BQT-G07,BQT-G,7,SƯỜN NON NẤU TIÊU XANH - BÁNH MÌ,"Pork Ribs Braised with Green Peppercorns, Served with Bread",,,1400000,,Đang bán
-BQT-G08,BQT-G,8,BẮP BÒ ÚC NẤU RƯỢU VANG - BÁNH MÌ,"Australian Beef Shank Braised in Red Wine, Served with Bread",,,1400000,,Đang bán
-BQT-G09,BQT-G,9,BẮP BÒ ÚC NẤU CÀ RI XANH - BÁNH MÌ,Australian Beef Shank with Green Curry and Bread,,,1400000,,Đang bán
-BQT-G10,BQT-G,10,BẮP BÒ ÚC NẤU PATÉ - BÁNH MÌ,"Australian Beef Shank Braised with Pâté, Served with Bread",,,1400000,,Đang bán
-BQT-G11,BQT-G,11,BẮP BÒ ÚC HẦM ĐẬU NGỰ - BÁNH MÌ,"Australian Beef Shank Braised with Lima Beans, Served with Bread",,,1400000,,Đang bán
-BQT-G12,BQT-G,12,BẮP BÒ ÚC NẤU TIÊU XANH - BÁNH MÌ,Australian Beef Shank with Green Peppercorns and Bread,,,1400000,,Đang bán
-BQT-G13,BQT-G,13,BÒ CUỘN NẤM KIM CHÂM VỚI PHÔ MAI,Beef Rolls with Enoki Mushrooms and Cheese,,,1400000,,Đang bán
-BQT-G14,BQT-G,14,BÒ CUỘN BACON PHÔ MAI SỐT RƯỢU,"Beef Rolls with Bacon, Cheese and Wine Sauce",,,1600000,,Đang bán
-BQT-G15,BQT-G,15,BÒ ÚC ĐÚT LÒ VỚI NẤM RỪNG - BÁNH MÌ,Oven-Roasted Australian Beef with Wild Mushrooms and Bread,,,1800000,,Đang bán
-BQT-G16,BQT-G,16,BÒ ÚC NƯỚNG SỐT TERIYAKI & MĂNG TÂY TƯƠI - BÁNH MÌ,"Grilled Australian Beef with Teriyaki Sauce, Fresh Asparagus and Bread",,,1800000,,Đang bán
-BQT-G17,BQT-G,17,BÒ ÚC NƯỚNG SỐT TIÊU ĐEN & MĂNG TÂY TƯƠI - BÁNH MÌ,"Grilled Australian Beef with Black Pepper Sauce, Fresh Asparagus and Bread",,,1800000,,Đang bán
-BQT-G18,BQT-G,18,HEO SỮA QUAY - BÁNH BAO,Roast Suckling Pig with Steamed Buns,,,2600000,,Đang bán
-BQT-H01,BQT-H,1,CẢI THÌA XÀO HÀNH CÀ RỐT,Stir-Fried Bok Choy with Onion and Carrot,,,600000,,Đang bán
-BQT-H02,BQT-H,2,CẢI THÌA XÀO NẤM LINH CHI,Stir-Fried Bok Choy with Reishi Mushrooms,,,600000,,Đang bán
-BQT-H03,BQT-H,3,CẢI NGỌT HỒNG KÔNG XÀO TỎI,Stir-Fried Hong Kong Choy Sum with Garlic,,,600000,,Đang bán
-BQT-H04,BQT-H,4,BÔNG CẢI XÀO THẬP CẨM,Stir-Fried Mixed Broccoli and Vegetables,,,600000,,Đang bán
-BQT-H05,BQT-H,5,BÔNG CẢI SỐT TRỨNG,Broccoli with Egg Sauce,,,600000,,Đang bán
-BQT-H06,BQT-H,6,CẢI THÌA XÀO NẤM ĐÔNG CÔ SỐT DẦU HÀO,Stir-Fried Bok Choy and Shiitake Mushrooms with Oyster Sauce,,,600000,,Đang bán
-BQT-H07,BQT-H,7,BÔNG CẢI CÀ RỐT CẦN TÂY XÀO,"Stir-Fried Broccoli, Carrot and Celery",,,600000,,Đang bán
-BQT-H08,BQT-H,8,CẢI NGỒNG XÀO NẤM TƯƠI,Stir-Fried Flowering Greens with Fresh Mushrooms,,,600000,,Đang bán
-BQT-H09,BQT-H,9,BÔNG CẢI UYÊN ƯƠNG SỐT TRỨNG MUỐI,Two-Color Broccoli with Salted Egg Sauce,,,600000,,Đang bán
-BQT-H10,BQT-H,10,RAU CẢI XÀO THẬP CẨM,Stir-Fried Mixed Leafy Greens,,,600000,,Đang bán
-BQT-H11,BQT-H,11,BÔNG CẢI XÀO NẤM SỐT DẦU HÀO,Stir-Fried Broccoli and Mushrooms with Oyster Sauce,,,600000,,Đang bán
-BQT-H12,BQT-H,12,CẢI THÌA XÀO NẤM BẠCH LINH ĐÔNG CÔ SỐT DẦU HÀO,Stir-Fried Bok Choy with King Oyster and Shiitake Mushrooms in Oyster Sauce,,,600000,,Đang bán
-BQT-H13,BQT-H,13,BÔNG CẢI XÀO BẮP NON VÀ NẤM,Stir-Fried Broccoli with Baby Corn and Mushrooms,,,600000,,Đang bán
-BQT-H14,BQT-H,14,BÔNG CẢI XÀO TÔM,Stir-Fried Broccoli with Shrimp,,,800000,,Đang bán
-BQT-H15,BQT-H,15,CẢI RỔ XÀO NẤM BẠCH LINH,Stir-Fried Chinese Kale with King Oyster Mushrooms,,,800000,,Đang bán
-BQT-H16,BQT-H,16,CẢI RỔ XÀO NẤM ĐÔNG CÔ,Stir-Fried Chinese Kale with Shiitake Mushrooms,,,800000,,Đang bán
-BQT-H17,BQT-H,17,BÔNG CẢI HẤP ĐẬU HỦ NON - NẤM SỐT TƯƠNG CAY,Steamed Broccoli and Silken Tofu with Spicy Soy Mushroom Sauce,,,1000000,,Đang bán
-BQT-H18,BQT-H,18,CẢI RỔ XÀO NẤM ĐÔNG CÔ DĂM BÔNG,Stir-Fried Chinese Kale with Shiitake Mushrooms and Ham,,,1000000,,Đang bán
-BQT-H19,BQT-H,19,LA HÁN TÀU HỦ XÀO NẤM ĐÔNG CÔ,Buddha's Delight with Tofu and Shiitake Mushrooms,,,1000000,,Đang bán
-BQT-H20,BQT-H,20,MĂNG TÂY TƯƠI XÀO NẤM CAY,Stir-Fried Fresh Asparagus with Spicy Mushrooms,,,1000000,,Đang bán
-BQT-I01,BQT-I,1,CƠM CHIÊN GÀ XÉ,Fried Rice with Shredded Chicken,,,800000,,Đang bán
-BQT-I02,BQT-I,2,CƠM CHIÊN CÁ MẶN,Salted Fish Fried Rice,,,800000,,Đang bán
-BQT-I03,BQT-I,3,CƠM CHIÊN CÁ MẶN GÀ XÉ,Salted Fish and Shredded Chicken Fried Rice,,,800000,,Đang bán
-BQT-I04,BQT-I,4,CƠM CHIÊN VỊT QUAY TỨ XUYÊN,Sichuan-Style Roast Duck Fried Rice,,,1000000,,Đang bán
-BQT-I05,BQT-I,5,MÌ XÀO HỒNG KÔNG,Hong Kong-Style Stir-Fried Noodles,,,1000000,,Đang bán
-BQT-I06,BQT-I,6,CƠM CHIÊN THƯỢNG HẢI,Shanghai-Style Fried Rice,,,1000000,,Đang bán
-BQT-I07,BQT-I,7,CƠM CHIÊN GIÒN VỊT QUAY,Crispy Fried Rice with Roast Duck,,,1000000,,Đang bán
-BQT-I08,BQT-I,8,CƠM THẬP CẨM GÓI LÁ SEN,Mixed Rice Wrapped in Lotus Leaf,,,1000000,,Đang bán
-BQT-I09,BQT-I,9,CƠM CHIÊN DƯƠNG CHÂU,Yangzhou Fried Rice,,,1000000,,Đang bán
-BQT-I10,BQT-I,10,CƠM CHIÊN HẢI SẢN GRAND,Grand-Style Seafood Fried Rice,,,1200000,,Đang bán
-BQT-I11,BQT-I,11,CƠM CHIÊN HẢI SẢN KIỂU THÁI,Thai-Style Seafood Fried Rice,,,1200000,,Đang bán
-BQT-I12,BQT-I,12,CƠM CHIÊN CÁ MẶN THỊT CUA,Salted Fish and Crab Meat Fried Rice,,,1200000,,Đang bán
-BQT-I13,BQT-I,13,BÚN GẠO XÀO SINGAPORE,Singapore-Style Stir-Fried Rice Vermicelli,,,1000000,,Đang bán
-BQT-I14,BQT-I,14,MÌ XÀO HẢI SẢN CÀ RI,Stir-Fried Seafood Noodles with Curry,,,1000000,,Đang bán
-BQT-I15,BQT-I,15,MÌ XÀO HẢI SẢN,Stir-Fried Seafood Noodles,,,1200000,,Đang bán
-BQT-I16,BQT-I,16,MÌ PHÚC KIẾN XÀO HẢI SẢN RAU CỦ,Fujian-Style Stir-Fried Noodles with Seafood and Vegetables,,,1200000,,Đang bán
-BQT-I17,BQT-I,17,MÌ UDON BÒ ÚC,Udon Noodles with Australian Beef,,,1400000,,Đang bán
-BQT-I18,BQT-I,18,MÌ XÀO THỊT CỪU CÀ RI NỊ,Stir-Fried Noodles with Lamb and Curry,,,1400000,,Đang bán
-BQT-I19,BQT-I,19,MÌ UDON XÀO HẢI SẢN RAU CỦ,Stir-Fried Udon with Seafood and Vegetables,,,1400000,,Đang bán
-BQT-I20,BQT-I,20,MIẾN CUA XO TAY CẦM,Crab Glass Noodles in Clay Pot,,,1600000,,Đang bán
-BQT-J01,BQT-J,1,LẨU CÁ DIÊU HỒNG MĂNG CHUA,Red Tilapia and Pickled Bamboo Shoot Hot Pot,,,1200000,,Đang bán
-BQT-J02,BQT-J,2,LẨU GÀ TIỀM ỚT HIỂM,Double-Boiled Chicken and Bird's Eye Chili Hot Pot,,,1200000,,Đang bán
-BQT-J03,BQT-J,3,LẨU GÀ VƯƠNG QUỐC NẤM,Chicken and Assorted Mushroom Hot Pot,,,1200000,,Đang bán
-BQT-J04,BQT-J,4,LẨU CÁ LĂNG MĂNG CHUA,Catfish and Pickled Bamboo Shoot Hot Pot,,,1600000,,Đang bán
-BQT-J05,BQT-J,5,LẨU HẢI SẢN - BÚN,Seafood Hot Pot with Rice Vermicelli,,,1600000,,Đang bán
-BQT-J06,BQT-J,6,LẨU HẢI SẢN HOA ĐỒNG NỘI - BÚN,Seafood and Wildflower Hot Pot with Rice Vermicelli,,,1600000,,Đang bán
-BQT-J07,BQT-J,7,LẨU HẢI SẢN VƯƠNG QUỐC NẤM - BÚN,Seafood and Assorted Mushroom Hot Pot with Rice Vermicelli,,,1600000,,Đang bán
-BQT-J08,BQT-J,8,LẨU SÒ ĐIỆP RAU ĐỒNG NỘI - BÚN,Scallop and Wild Greens Hot Pot with Rice Vermicelli,,,1600000,,Đang bán
-BQT-J09,BQT-J,9,LẨU THÁI HẢI SẢN - BÚN,Thai-Style Seafood Hot Pot with Rice Vermicelli,,,1600000,,Đang bán
-BQT-J10,BQT-J,10,LẨU CUA ĐỒNG HẢI SẢN - BÚN,Freshwater Crab and Seafood Hot Pot with Rice Vermicelli,,,1800000,,Đang bán
-BQT-J11,BQT-J,11,LẨU CÁ TẦM MĂNG CHUA,Sturgeon and Pickled Bamboo Shoot Hot Pot,,,2000000,,Đang bán
-BQT-J12,BQT-J,12,LẨU TÔM CÀNG - BÚN GẠO,River Prawn Hot Pot with Rice Vermicelli,,,2600000,,Đang bán
-BQT-K01,BQT-K,1,CHÈ THẠCH VẢI,Sweet Lychee Jelly Dessert,,,600000,,Đang bán
-BQT-K02,BQT-K,2,CHÈ SEN TUYẾT NHĨ LÔ HỘI,"Sweet Lotus Seed, Snow Fungus and Aloe Vera Soup",,,600000,,Đang bán
-BQT-K03,BQT-K,3,COCKTAIL TRÁI CÂY CÁC LOẠI,Assorted Fruit Cocktail,,,600000,,Đang bán
-BQT-K04,BQT-K,4,TRÁI CÂY NHIỆT ĐỚI,Tropical Fruits,,,600000,,Đang bán
-BQT-K05,BQT-K,5,CHÈ NHÃN CỦ NĂNG TÁO KHÔ,"Sweet Longan, Water Chestnut and Dried Jujube Soup",,,600000,,Đang bán
-BQT-K06,BQT-K,6,CHÈ SEN CUNG ĐÌNH,Imperial-Style Sweet Lotus Seed Soup,,,600000,,Đang bán
-BQT-K07,BQT-K,7,CHÈ SEN TUYẾT NHĨ,Sweet Lotus Seed and Snow Fungus Soup,,,600000,,Đang bán
-BQT-K08,BQT-K,8,CHÈ BẠCH QUẢ TÁO TÀU RONG BIỂN NHẬT,"Sweet Ginkgo Nut, Jujube and Japanese Seaweed Soup",,,600000,,Đang bán
-BQT-K09,BQT-K,9,RAU CÂU DỪA,Coconut Jelly,,,600000,,Đang bán
-BQT-K10,BQT-K,10,CHÈ SEN TUYẾT NHĨ RONG BIỂN,"Sweet Lotus Seed, Snow Fungus and Seaweed Soup",,,600000,,Đang bán
-BQT-K11,BQT-K,11,CHOCOLATE MOUSSE,Chocolate Mousse,,,600000,,Đang bán
-BQT-K12,BQT-K,12,CHÈ TUYẾT NHĨ TÁO ĐỎ,Sweet Snow Fungus and Red Date Soup,,,600000,,Đang bán
-BQT-K13,BQT-K,13,TIRAMISU,Tiramisu,,,600000,,Đang bán
-BQT-K14,BQT-K,14,CHÈ ĐẬU ĐỎ TUYẾT NHĨ,Sweet Red Bean and Snow Fungus Soup,,,600000,,Đang bán
-BQT-K15,BQT-K,15,BÁNH OPERA,Opera Cake,,,600000,,Đang bán
-BQT-K16,BQT-K,16,CHÈ KHÚC BẠCH,Khuc Bach Almond Milk Jelly Dessert,,,800000,,Đang bán
-BQT-K17,BQT-K,17,PASSION CHEESE,Passion Fruit Cheesecake,,,800000,,Đang bán
-BQT-K18,BQT-K,18,CHÈ KHÚC BẠCH TRÀ XANH,Matcha Khuc Bach Almond Milk Jelly Dessert,,,800000,,Đang bán
-BQT-K19,BQT-K,19,NHO MỸ,American Grapes,,,800000,,Đang bán
+item_id,cat_id,thu_tu,ten_vi,ten_en,mo_ta_vi,mo_ta_en,gia,nhan,trang_thai,anh
+BQT-A01,BQT-A,1,BÁNH XẾP NHÂN THỊT CHIÊN,Crispy Fried Meat Dumplings,,,500000,,Đang bán,
+BQT-A02,BQT-A,2,BÁNH MÌ BƠ TỎI,Garlic Butter Bread,,,500000,,Đang bán,
+BQT-A03,BQT-A,3,BÁNH SANDWICH PHÔ MAI,Cheese Sandwiches,,,500000,,Đang bán,
+BQT-A04,BQT-A,4,BÁNH TART THỊT HEO XÔNG KHÓI,Smoked Pork Tartlets,,,500000,,Đang bán,
+BQT-A05,BQT-A,5,BÁNH CROISSANT DĂM BÔNG SỐT MAYONNAISE,Ham Croissants with Mayonnaise,,,500000,,Đang bán,
+BQT-A06,BQT-A,6,BÁNH TART DĂM BÔNG,Ham Tartlets,,,500000,,Đang bán,
+BQT-A07,BQT-A,7,PIZZA DĂM BÔNG,Ham Pizza,,,500000,,Đang bán,
+BQT-A08,BQT-A,8,BÁNH CROISSANT BÒ,Beef Croissants,,,500000,,Đang bán,
+BQT-A09,BQT-A,9,BÁNH PATE CHOUX,Savory Meat Puff Pastry (Pâté Chaud),,,500000,,Đang bán,
+BQT-A10,BQT-A,10,BÁNH CROISSANT CUỘN PHÔ MAI,Cheese-Filled Croissant Rolls,,,500000,,Đang bán,
+BQT-A11,BQT-A,11,XÚC XÍCH CUỘN,Sausage Rolls,,,500000,,Đang bán,
+BQT-A12,BQT-A,12,PIZZA HẢI SẢN,Seafood Pizza,,,700000,,Đang bán,
+BQT-A13,BQT-A,13,BÁNH TART HẢI SẢN,Seafood Tartlets,,,700000,,Đang bán,
+BQT-A14,BQT-A,14,BÁNH TART CUA,Crab Tartlets,,,700000,,Đang bán,
+BQT-B01,BQT-B,1,GỎI GÀ NƯỚNG DƯA LEO,Grilled Chicken and Cucumber Salad,,,800000,,Đang bán,
+BQT-B02,BQT-B,2,GỎI GÀ CỦ SEN,Chicken and Lotus Root Salad,,,800000,,Đang bán,
+BQT-B03,BQT-B,3,GỎI SỨA TỨ XUYÊN,Sichuan-Style Jellyfish Salad,,,800000,,Đang bán,
+BQT-B04,BQT-B,4,GỎI XOÀI TÔM TƯƠI,Green Mango Salad with Fresh Shrimp,,,900000,,Đang bán,
+BQT-B05,BQT-B,5,GỎI BẠCH TUỘC NHẬT DƯA CHUA,Japanese Octopus and Pickled Vegetable Salad,,,900000,,Đang bán,
+BQT-B06,BQT-B,6,XÀ LÁCH TRÁI CÂY TÔM,Shrimp and Fruit Salad,,,900000,,Đang bán,
+BQT-B07,BQT-B,7,GỎI VỊT QUAY,Roast Duck Salad,,,1000000,,Đang bán,
+BQT-B08,BQT-B,8,GỎI BÔNG CẢI TÔM HẠT ĐIỀU,Broccoli Salad with Shrimp and Cashews,,,1000000,,Đang bán,
+BQT-B09,BQT-B,9,GỎI CỦ HỦ DỪA TÔM THỊT,Coconut Heart Salad with Shrimp and Pork,,,1200000,,Đang bán,
+BQT-B10,BQT-B,10,GỎI BÒ SUNG TÚC,"Beef Salad, Sung Tuc Style",,,1200000,,Đang bán,
+BQT-B11,BQT-B,11,GỎI CẢI MẦM THỊT BÒ,Beef and Microgreens Salad,,,1200000,,Đang bán,
+BQT-B12,BQT-B,12,CẢI NON TRỘN THỊT BÊ,Young Greens and Veal Salad,,,1200000,,Đang bán,
+BQT-B13,BQT-B,13,GỎI NGÓ SEN TÔM THỊT,Lotus Stem Salad with Shrimp and Pork,,,1200000,,Đang bán,
+BQT-B14,BQT-B,14,GỎI HẢI SẢN CHUA CAY KIỂU THÁI,Thai-Style Spicy and Sour Seafood Salad,,,1400000,,Đang bán,
+BQT-B15,BQT-B,15,GỎI BƯỞI HẢI SẢN,Pomelo and Seafood Salad,,,1400000,,Đang bán,
+BQT-B16,BQT-B,16,GỎI TÔM CÀNG,River Prawn Salad,,,1400000,,Đang bán,
+BQT-B17,BQT-B,17,GỎI NGŨ SẮC,Five-Color Salad,,,1600000,,Đang bán,
+BQT-B18,BQT-B,18,GỎI MỰC KIỂU THÁI,Thai-Style Squid Salad,,,1600000,,Đang bán,
+BQT-C01,BQT-C,1,GÀ CHIÊN GIÒN SỐT PHÔ MAI,Crispy Chicken with Cheese Sauce,,,800000,,Đang bán,
+BQT-C02,BQT-C,2,GÀ LĂN MÈ,Sesame-Crusted Chicken,,,800000,,Đang bán,
+BQT-C03,BQT-C,3,GÀ XÀO HẠT ĐIỀU,Stir-Fried Chicken with Cashews,,,800000,,Đang bán,
+BQT-C04,BQT-C,4,SÒ ĐIỆP CHIÊN GIÒN SỐT COCKTAIL,Crispy Scallops with Cocktail Sauce,,,800000,,Đang bán,
+BQT-C05,BQT-C,5,TÔM CHIÊN CỐM,Crispy Shrimp Coated in Green Rice Flakes,,,900000,,Đang bán,
+BQT-C06,BQT-C,6,CÁ CHẼM CHIÊN GIÒN SỐT COCKTAIL,Crispy Sea Bass with Cocktail Sauce,,,900000,,Đang bán,
+BQT-C07,BQT-C,7,CHẠO TÔM,Grilled Shrimp Paste on Sugarcane,,,900000,,Đang bán,
+BQT-C08,BQT-C,8,TÔM CHIÊN HẠNH NHÂN,Almond-Crusted Shrimp,,,900000,,Đang bán,
+BQT-C09,BQT-C,9,RAU CỦ CUỘN THỊT BA RỌI XÔNG KHÓI,Vegetables Wrapped in Smoked Pork Belly,,,900000,,Đang bán,
+BQT-C10,BQT-C,10,PHƯỢNG HOÀNG TẢO BIỂN,Phoenix-Style Seaweed,,,900000,,Đang bán,
+BQT-C11,BQT-C,11,SÒ ĐIỆP SONG LONG,Song Long Scallops,,,900000,,Đang bán,
+BQT-C12,BQT-C,12,NEM NƯỚNG,Vietnamese Grilled Pork Sausages,,,900000,,Đang bán,
+BQT-C13,BQT-C,13,CHẢ GIÒ GRAND,Grand-Style Crispy Spring Rolls,,,1000000,,Đang bán,
+BQT-C14,BQT-C,14,HÀO NƯỚNG PHÔ MAI,Baked Oysters with Cheese,,,1000000,,Đang bán,
+BQT-C15,BQT-C,15,CHẢ GIÒ VỊT QUAY TỨ XUYÊN,Sichuan-Style Roast Duck Spring Rolls,,,1000000,,Đang bán,
+BQT-C16,BQT-C,16,CHẢ GIÒ HẢI SẢN TRÁI CÂY,Seafood and Fruit Spring Rolls,,,1200000,,Đang bán,
+BQT-C17,BQT-C,17,CHẢ GIÒ TÔM CUA,Shrimp and Crab Spring Rolls,,,1200000,,Đang bán,
+BQT-C18,BQT-C,18,BÒ LỤI,Grilled Beef Skewers,,,1200000,,Đang bán,
+BQT-C19,BQT-C,19,CÀNG CUA BÁCH HOA,Bach Hoa Stuffed Crab Claws,,,1200000,,Đang bán,
+BQT-C20,BQT-C,20,THANH CUA SỐT MAYONNAISE,Crab Sticks with Mayonnaise,,,1200000,,Đang bán,
+BQT-C21,BQT-C,21,NEM RÁN CUA BỂ,Hanoi-Style Sea Crab Spring Rolls,,,1200000,,Đang bán,
+BQT-C22,BQT-C,22,MỰC CHIÊN GIÒN SỐT Ô LIU ĐEN,Crispy Squid with Black Olive Sauce,,,1600000,,Đang bán,
+BQT-C23,BQT-C,23,CHẢ MỰC THÌ LÀ,Dill-Flavored Squid Cakes,,,1600000,,Đang bán,
+BQT-C24,BQT-C,24,CHẢ MỰC HẠ LONG,Ha Long Squid Cakes,,,1600000,,Đang bán,
+BQT-C25,BQT-C,25,MỰC CHIÊN HẠNH NHÂN,Almond-Crusted Squid,,,1600000,,Đang bán,
+BQT-D01,BQT-D,1,SÚP TAM TƠ,Three-Shred Soup,,,800000,,Đang bán,
+BQT-D02,BQT-D,2,SÚP GÀ NẤM,Chicken and Mushroom Soup,,,800000,,Đang bán,
+BQT-D03,BQT-D,3,SÚP CUA NẤM BÀO NGƯ,Crab and Oyster Mushroom Soup,,,800000,,Đang bán,
+BQT-D04,BQT-D,4,SÚP CUA BẮP NON,Crab and Baby Corn Soup,,,800000,,Đang bán,
+BQT-D05,BQT-D,5,SÚP CUA TÓC TIÊN,Crab and Black Moss Soup,,,800000,,Đang bán,
+BQT-D06,BQT-D,6,SÚP GÀ SÂM HOA KỲ,Chicken and American Ginseng Soup,,,800000,,Đang bán,
+BQT-D07,BQT-D,7,SÚP SÒ ĐIỆP MĂNG TÂY,Scallop and Asparagus Soup,,,800000,,Đang bán,
+BQT-D08,BQT-D,8,SÚP CUA TUYẾT NHĨ,Crab and Snow Fungus Soup,,,800000,,Đang bán,
+BQT-D09,BQT-D,9,SÚP CUA MĂNG TÂY TƯƠI,Crab and Fresh Asparagus Soup,,,800000,,Đang bán,
+BQT-D10,BQT-D,10,SÚP HẢI SÂM BÀO NGƯ,Sea Cucumber and Abalone Soup,,,900000,,Đang bán,
+BQT-D11,BQT-D,11,SÚP CUA SÒ ĐIỆP,Crab and Scallop Soup,,,900000,,Đang bán,
+BQT-D12,BQT-D,12,SÚP CUA BÀO NGƯ,Crab and Abalone Soup,,,900000,,Đang bán,
+BQT-D13,BQT-D,13,SÚP CUA SÒ ĐIỆP ĐÔNG CÔ,"Crab, Scallop and Shiitake Mushroom Soup",,,1000000,,Đang bán,
+BQT-D14,BQT-D,14,SÚP CUA BÀO NGƯ NẤM,"Crab, Abalone and Mushroom Soup",,,1000000,,Đang bán,
+BQT-D15,BQT-D,15,SÚP HẢI SẢN NẤM LINH CHI,Seafood and Reishi Mushroom Soup,,,1400000,,Đang bán,
+BQT-D16,BQT-D,16,SÚP HẢI SẢN NẤM BÀO NGƯ,Seafood and Oyster Mushroom Soup,,,1400000,,Đang bán,
+BQT-D17,BQT-D,17,SÚP HẢI SẢN RONG BIỂN NHẬT,Seafood Soup with Japanese Seaweed,,,1400000,,Đang bán,
+BQT-D18,BQT-D,18,SÚP HẢI SẢN MĂNG TÂY,Seafood and Asparagus Soup,,,1400000,,Đang bán,
+BQT-D19,BQT-D,19,SÚP HẢI SẢN BÀO NGƯ,Seafood and Abalone Soup,,,1600000,,Đang bán,
+BQT-D20,BQT-D,20,SÚP TÔM HÙM HẢI SẢN,Lobster and Seafood Soup,,,2800000,,Đang bán,
+BQT-D21,BQT-D,21,SÚP VI CÁ BÀO NGƯ,Shark Fin and Abalone Soup,,,3800000,,Đang bán,
+BQT-D22,BQT-D,22,SÚP VI CÁ CUA,Shark Fin and Crab Soup,,,3800000,,Đang bán,
+BQT-D23,BQT-D,23,SÚP VI CÁ BÀO NGƯ HẢI SÂM,"Shark Fin, Abalone and Sea Cucumber Soup",,,4000000,,Đang bán,
+BQT-E01,BQT-E,1,CÁ CHẼM PHI LÊ HẤP HÀNH GỪNG,Steamed Sea Bass Fillet with Ginger and Spring Onion,,,1200000,,Đang bán,
+BQT-E02,BQT-E,2,CÁ CHẼM PHI LÊ CHIÊN GIÒN SỐT TAM SẮC HỒNG PHÚC,Crispy Sea Bass Fillet with Three-Color Hong Phuc Sauce,,,1200000,,Đang bán,
+BQT-E03,BQT-E,3,CÁ CHẼM PHI LÊ HẤP HỒNG KÔNG,Hong Kong-Style Steamed Sea Bass Fillet,,,1200000,,Đang bán,
+BQT-E04,BQT-E,4,CÁ CHẼM PHI LÊ HẤP NGŨ LIỄU,Steamed Sea Bass Fillet with Five-Vegetable Sauce,,,1200000,,Đang bán,
+BQT-E05,BQT-E,5,CÁ CHẼM PHI LÊ CHIÊN GIÒN SỐT CHUA NGỌT,Crispy Sea Bass Fillet with Sweet and Sour Sauce,,,1200000,,Đang bán,
+BQT-E06,BQT-E,6,CÁ CHẼM PHI LÊ CHIÊN GIÒN SỐT CHANH DÂY,Crispy Sea Bass Fillet with Passion Fruit Sauce,,,1200000,,Đang bán,
+BQT-E07,BQT-E,7,CÁ CHẼM PHI LÊ CHIÊN GIÒN SỐT THƠM,Crispy Sea Bass Fillet with Pineapple Sauce,,,1200000,,Đang bán,
+BQT-E08,BQT-E,8,CÁ CHẼM PHI LÊ HẤP TRIỀU CHÂU,Teochew-Style Steamed Sea Bass Fillet,,,1200000,,Đang bán,
+BQT-E09,BQT-E,9,CUA LỘT RANG MUỐI ỚT,Soft-Shell Crab Tossed with Chili Salt,,,1200000,,Đang bán,
+BQT-E10,BQT-E,10,CUA LỘT RANG TIÊU,Soft-Shell Crab Tossed with Pepper,,,1200000,,Đang bán,
+BQT-E11,BQT-E,11,CUA LỘT KIM SA,Golden Salted-Egg Soft-Shell Crab,,,1200000,,Đang bán,
+BQT-E12,BQT-E,12,CUA LỘT CHIÊN GIÒN SỐT XÍ MUỘI,Crispy Soft-Shell Crab with Plum Sauce,,,1200000,,Đang bán,
+BQT-E13,BQT-E,13,TÔM SÚ SỐT SAMBAL CHILLI,Tiger Prawns with Sambal Chili Sauce,,,1200000,,Đang bán,
+BQT-E14,BQT-E,14,TÔM SÚ HOÀNG KIM,Golden Tiger Prawns,,,1200000,,Đang bán,
+BQT-E15,BQT-E,15,TÔM SÚ HẤP THƯỢNG UYỂN,Royal-Style Steamed Tiger Prawns,,,1200000,,Đang bán,
+BQT-E16,BQT-E,16,TÔM SÚ HẤP TRÁI DỪA,Tiger Prawns Steamed in Young Coconut,,,1200000,,Đang bán,
+BQT-E17,BQT-E,17,TÔM SÚ SỐT SINGAPORE,Singapore-Style Tiger Prawns,,,1200000,,Đang bán,
+BQT-E18,BQT-E,18,TỔ CHIM HẢI SẢN UYÊN ƯƠNG,Seafood Duo in a Crispy Bird's Nest Basket,,,1400000,,Đang bán,
+BQT-E19,BQT-E,19,CÁ MÚ HẤP HÀNH GỪNG THƯỢNG HẠNG,Premium Steamed Grouper with Ginger and Spring Onion,,,1600000,,Đang bán,
+BQT-E20,BQT-E,20,CÁ MÚ HẤP HỒNG KÔNG,Hong Kong-Style Steamed Grouper,,,1600000,,Đang bán,
+BQT-E21,BQT-E,21,CÁ TẦM NƯỚNG MUỐI HỒNG,Grilled Sturgeon with Pink Salt,,,1800000,,Đang bán,
+BQT-E22,BQT-E,22,CÁ TẦM NƯỚNG MUỐI ỚT,Grilled Sturgeon with Chili Salt,,,1800000,,Đang bán,
+BQT-E23,BQT-E,23,CÁ LING NEW ZEALAND ÁP CHẢO SỐT BƠ CHANH,Pan-Seared New Zealand Ling Fish with Lemon Butter Sauce,,,1800000,,Đang bán,
+BQT-E24,BQT-E,24,CÁ LING NZ ÁP CHẢO SỐT TERIYAKI,Pan-Seared New Zealand Ling Fish with Teriyaki Sauce,,,1800000,,Đang bán,
+BQT-E25,BQT-E,25,TÔM CÀNG SỐT SAMBAL CHILLI,River Prawns with Sambal Chili Sauce,,,2200000,,Đang bán,
+BQT-E26,BQT-E,26,TÔM CÀNG HOÀNG KIM,Golden River Prawns,,,2200000,,Đang bán,
+BQT-E27,BQT-E,27,TÔM CÀNG HẤP THƯỢNG UYỂN,Royal-Style Steamed River Prawns,,,2200000,,Đang bán,
+BQT-E28,BQT-E,28,TÔM CÀNG HẤP TRÁI DỪA,River Prawns Steamed in Young Coconut,,,2400000,,Đang bán,
+BQT-E29,BQT-E,29,TÔM CÀNG SỐT SINGAPORE,Singapore-Style River Prawns,,,2400000,,Đang bán,
+BQT-E30,BQT-E,30,CÁ HỒI NA UY ÁP CHẢO SỐT CHANH DÂY,Pan-Seared Norwegian Salmon with Passion Fruit Sauce,,,2400000,,Đang bán,
+BQT-E31,BQT-E,31,CÁ HỒI NA UY ĐÚT LÒ PHÔ MAI MĂNG TÂY NƯỚNG,Cheese-Baked Norwegian Salmon with Grilled Asparagus,,,2600000,,Đang bán,
+BQT-E32,BQT-E,32,CÁ MÚ TƯỢNG HẤP XÌ DẦU THƯỢNG HẠNG,Premium Steamed Giant Grouper with Soy Sauce,,,4200000,,Đang bán,
+BQT-E33,BQT-E,33,TÔM HÙM ĐÚT LÒ PHÔ MAI - KHOAI TÂY MÚI CAU,Cheese-Baked Lobster with Potato Wedges,,,5000000,,Đang bán,
+BQT-E34,BQT-E,34,CÁ TUYẾT ÁP CHẢO SỐT NẤM TRUFFLE,Pan-Seared Cod with Truffle Mushroom Sauce,,,5000000,,Đang bán,
+BQT-F01,BQT-F,1,ĐÙI GÀ RÔ TI - BÁNH BAO CHIÊN,Roasted Chicken Leg with Fried Steamed Buns,,,1000000,,Đang bán,
+BQT-F02,BQT-F,2,GÀ HẤP CẢI BẸ XANH,Steamed Chicken with Mustard Greens,,,1000000,,Đang bán,
+BQT-F03,BQT-F,3,GÀ HẦM THƯỢNG UYỂN,Royal-Style Braised Chicken,,,1000000,,Đang bán,
+BQT-F04,BQT-F,4,GÀ SỐT MẮM NHĨ - XÔI NGŨ SẮC,Chicken with Premium Fish Sauce and Five-Color Sticky Rice,,,1000000,,Đang bán,
+BQT-F05,BQT-F,5,GÀ QUAY XÔI CHIÊN PHỒNG,Roast Chicken with Crispy Puffed Sticky Rice,,,1000000,,Đang bán,
+BQT-F06,BQT-F,6,GÀ QUAY SỐT DÂU - BÁNH BAO,Roast Chicken with Strawberry Sauce and Steamed Buns,,,1000000,,Đang bán,
+BQT-F07,BQT-F,7,GÀ TIỀM CHUỖI NGỌC - BÁNH MÌ,Chuoi Ngoc-Style Double-Boiled Chicken with Bread,,,1000000,,Đang bán,
+BQT-F08,BQT-F,8,GÀ TIỀM NHỒI NGŨ QUẢ - BÁNH MÌ,"Double-Boiled Chicken Stuffed with Five Fruits, Served with Bread",,,1000000,,Đang bán,
+BQT-F09,BQT-F,9,VỊT CHIÊN GIÒN SỐT CHANH DÂY,Crispy Duck with Passion Fruit Sauce,,,1000000,,Đang bán,
+BQT-F10,BQT-F,10,CÀ RI GÀ - BÁNH MÌ,Chicken Curry with Bread,,,1200000,,Đang bán,
+BQT-F11,BQT-F,11,GÀ NẤU PATÉ - BÁNH MÌ,"Chicken Braised with Pâté, Served with Bread",,,1200000,,Đang bán,
+BQT-F12,BQT-F,12,GÀ NẤU TIÊU XANH - BÁNH MÌ,"Chicken Braised with Green Peppercorns, Served with Bread",,,1200000,,Đang bán,
+BQT-F13,BQT-F,13,VỊT QUAY - BÁNH BAO,Roast Duck with Steamed Buns,,,1600000,,Đang bán,
+BQT-F14,BQT-F,14,BỒ CÂU QUAY - BÁNH BAO,Roast Pigeon with Steamed Buns,,,2000000,,Đang bán,
+BQT-G01,BQT-G,1,SƯỜN NON NẤU PATÉ - BÁNH MÌ,"Pork Ribs Braised with Pâté, Served with Bread",,,1200000,,Đang bán,
+BQT-G02,BQT-G,2,GIÒ HEO HẦM SỐT TÓC TIÊN ĐÔNG CÔ,Braised Pork Knuckle with Black Moss and Shiitake Sauce,,,1200000,,Đang bán,
+BQT-G03,BQT-G,3,SƯỜN NON HẦM ĐẬU NGỰ - BÁNH MÌ,"Pork Ribs Braised with Lima Beans, Served with Bread",,,1200000,,Đang bán,
+BQT-G04,BQT-G,4,SƯỜN NON NƯỚNG BBQ - KHOAI TÂY,Barbecue Pork Ribs with Potatoes,,,1200000,,Đang bán,
+BQT-G05,BQT-G,5,SƯỜN NON SỐT TƯƠNG ỚT MỸ - KHOAI TÂY,Pork Ribs with American-Style Chili Sauce and Potatoes,,,1200000,,Đang bán,
+BQT-G06,BQT-G,6,SƯỜN NON NẤU RƯỢU VANG - BÁNH MÌ,Red Wine-Braised Pork Ribs with Bread,,,1400000,,Đang bán,
+BQT-G07,BQT-G,7,SƯỜN NON NẤU TIÊU XANH - BÁNH MÌ,"Pork Ribs Braised with Green Peppercorns, Served with Bread",,,1400000,,Đang bán,
+BQT-G08,BQT-G,8,BẮP BÒ ÚC NẤU RƯỢU VANG - BÁNH MÌ,"Australian Beef Shank Braised in Red Wine, Served with Bread",,,1400000,,Đang bán,
+BQT-G09,BQT-G,9,BẮP BÒ ÚC NẤU CÀ RI XANH - BÁNH MÌ,Australian Beef Shank with Green Curry and Bread,,,1400000,,Đang bán,
+BQT-G10,BQT-G,10,BẮP BÒ ÚC NẤU PATÉ - BÁNH MÌ,"Australian Beef Shank Braised with Pâté, Served with Bread",,,1400000,,Đang bán,
+BQT-G11,BQT-G,11,BẮP BÒ ÚC HẦM ĐẬU NGỰ - BÁNH MÌ,"Australian Beef Shank Braised with Lima Beans, Served with Bread",,,1400000,,Đang bán,
+BQT-G12,BQT-G,12,BẮP BÒ ÚC NẤU TIÊU XANH - BÁNH MÌ,Australian Beef Shank with Green Peppercorns and Bread,,,1400000,,Đang bán,
+BQT-G13,BQT-G,13,BÒ CUỘN NẤM KIM CHÂM VỚI PHÔ MAI,Beef Rolls with Enoki Mushrooms and Cheese,,,1400000,,Đang bán,
+BQT-G14,BQT-G,14,BÒ CUỘN BACON PHÔ MAI SỐT RƯỢU,"Beef Rolls with Bacon, Cheese and Wine Sauce",,,1600000,,Đang bán,
+BQT-G15,BQT-G,15,BÒ ÚC ĐÚT LÒ VỚI NẤM RỪNG - BÁNH MÌ,Oven-Roasted Australian Beef with Wild Mushrooms and Bread,,,1800000,,Đang bán,
+BQT-G16,BQT-G,16,BÒ ÚC NƯỚNG SỐT TERIYAKI & MĂNG TÂY TƯƠI - BÁNH MÌ,"Grilled Australian Beef with Teriyaki Sauce, Fresh Asparagus and Bread",,,1800000,,Đang bán,
+BQT-G17,BQT-G,17,BÒ ÚC NƯỚNG SỐT TIÊU ĐEN & MĂNG TÂY TƯƠI - BÁNH MÌ,"Grilled Australian Beef with Black Pepper Sauce, Fresh Asparagus and Bread",,,1800000,,Đang bán,
+BQT-G18,BQT-G,18,HEO SỮA QUAY - BÁNH BAO,Roast Suckling Pig with Steamed Buns,,,2600000,,Đang bán,
+BQT-H01,BQT-H,1,CẢI THÌA XÀO HÀNH CÀ RỐT,Stir-Fried Bok Choy with Onion and Carrot,,,600000,,Đang bán,
+BQT-H02,BQT-H,2,CẢI THÌA XÀO NẤM LINH CHI,Stir-Fried Bok Choy with Reishi Mushrooms,,,600000,,Đang bán,
+BQT-H03,BQT-H,3,CẢI NGỌT HỒNG KÔNG XÀO TỎI,Stir-Fried Hong Kong Choy Sum with Garlic,,,600000,,Đang bán,
+BQT-H04,BQT-H,4,BÔNG CẢI XÀO THẬP CẨM,Stir-Fried Mixed Broccoli and Vegetables,,,600000,,Đang bán,
+BQT-H05,BQT-H,5,BÔNG CẢI SỐT TRỨNG,Broccoli with Egg Sauce,,,600000,,Đang bán,
+BQT-H06,BQT-H,6,CẢI THÌA XÀO NẤM ĐÔNG CÔ SỐT DẦU HÀO,Stir-Fried Bok Choy and Shiitake Mushrooms with Oyster Sauce,,,600000,,Đang bán,
+BQT-H07,BQT-H,7,BÔNG CẢI CÀ RỐT CẦN TÂY XÀO,"Stir-Fried Broccoli, Carrot and Celery",,,600000,,Đang bán,
+BQT-H08,BQT-H,8,CẢI NGỒNG XÀO NẤM TƯƠI,Stir-Fried Flowering Greens with Fresh Mushrooms,,,600000,,Đang bán,
+BQT-H09,BQT-H,9,BÔNG CẢI UYÊN ƯƠNG SỐT TRỨNG MUỐI,Two-Color Broccoli with Salted Egg Sauce,,,600000,,Đang bán,
+BQT-H10,BQT-H,10,RAU CẢI XÀO THẬP CẨM,Stir-Fried Mixed Leafy Greens,,,600000,,Đang bán,
+BQT-H11,BQT-H,11,BÔNG CẢI XÀO NẤM SỐT DẦU HÀO,Stir-Fried Broccoli and Mushrooms with Oyster Sauce,,,600000,,Đang bán,
+BQT-H12,BQT-H,12,CẢI THÌA XÀO NẤM BẠCH LINH ĐÔNG CÔ SỐT DẦU HÀO,Stir-Fried Bok Choy with King Oyster and Shiitake Mushrooms in Oyster Sauce,,,600000,,Đang bán,
+BQT-H13,BQT-H,13,BÔNG CẢI XÀO BẮP NON VÀ NẤM,Stir-Fried Broccoli with Baby Corn and Mushrooms,,,600000,,Đang bán,
+BQT-H14,BQT-H,14,BÔNG CẢI XÀO TÔM,Stir-Fried Broccoli with Shrimp,,,800000,,Đang bán,
+BQT-H15,BQT-H,15,CẢI RỔ XÀO NẤM BẠCH LINH,Stir-Fried Chinese Kale with King Oyster Mushrooms,,,800000,,Đang bán,
+BQT-H16,BQT-H,16,CẢI RỔ XÀO NẤM ĐÔNG CÔ,Stir-Fried Chinese Kale with Shiitake Mushrooms,,,800000,,Đang bán,
+BQT-H17,BQT-H,17,BÔNG CẢI HẤP ĐẬU HỦ NON - NẤM SỐT TƯƠNG CAY,Steamed Broccoli and Silken Tofu with Spicy Soy Mushroom Sauce,,,1000000,,Đang bán,
+BQT-H18,BQT-H,18,CẢI RỔ XÀO NẤM ĐÔNG CÔ DĂM BÔNG,Stir-Fried Chinese Kale with Shiitake Mushrooms and Ham,,,1000000,,Đang bán,
+BQT-H19,BQT-H,19,LA HÁN TÀU HỦ XÀO NẤM ĐÔNG CÔ,Buddha's Delight with Tofu and Shiitake Mushrooms,,,1000000,,Đang bán,
+BQT-H20,BQT-H,20,MĂNG TÂY TƯƠI XÀO NẤM CAY,Stir-Fried Fresh Asparagus with Spicy Mushrooms,,,1000000,,Đang bán,
+BQT-I01,BQT-I,1,CƠM CHIÊN GÀ XÉ,Fried Rice with Shredded Chicken,,,800000,,Đang bán,
+BQT-I02,BQT-I,2,CƠM CHIÊN CÁ MẶN,Salted Fish Fried Rice,,,800000,,Đang bán,
+BQT-I03,BQT-I,3,CƠM CHIÊN CÁ MẶN GÀ XÉ,Salted Fish and Shredded Chicken Fried Rice,,,800000,,Đang bán,
+BQT-I04,BQT-I,4,CƠM CHIÊN VỊT QUAY TỨ XUYÊN,Sichuan-Style Roast Duck Fried Rice,,,1000000,,Đang bán,
+BQT-I05,BQT-I,5,MÌ XÀO HỒNG KÔNG,Hong Kong-Style Stir-Fried Noodles,,,1000000,,Đang bán,
+BQT-I06,BQT-I,6,CƠM CHIÊN THƯỢNG HẢI,Shanghai-Style Fried Rice,,,1000000,,Đang bán,
+BQT-I07,BQT-I,7,CƠM CHIÊN GIÒN VỊT QUAY,Crispy Fried Rice with Roast Duck,,,1000000,,Đang bán,
+BQT-I08,BQT-I,8,CƠM THẬP CẨM GÓI LÁ SEN,Mixed Rice Wrapped in Lotus Leaf,,,1000000,,Đang bán,
+BQT-I09,BQT-I,9,CƠM CHIÊN DƯƠNG CHÂU,Yangzhou Fried Rice,,,1000000,,Đang bán,
+BQT-I10,BQT-I,10,CƠM CHIÊN HẢI SẢN GRAND,Grand-Style Seafood Fried Rice,,,1200000,,Đang bán,
+BQT-I11,BQT-I,11,CƠM CHIÊN HẢI SẢN KIỂU THÁI,Thai-Style Seafood Fried Rice,,,1200000,,Đang bán,
+BQT-I12,BQT-I,12,CƠM CHIÊN CÁ MẶN THỊT CUA,Salted Fish and Crab Meat Fried Rice,,,1200000,,Đang bán,
+BQT-I13,BQT-I,13,BÚN GẠO XÀO SINGAPORE,Singapore-Style Stir-Fried Rice Vermicelli,,,1000000,,Đang bán,
+BQT-I14,BQT-I,14,MÌ XÀO HẢI SẢN CÀ RI,Stir-Fried Seafood Noodles with Curry,,,1000000,,Đang bán,
+BQT-I15,BQT-I,15,MÌ XÀO HẢI SẢN,Stir-Fried Seafood Noodles,,,1200000,,Đang bán,
+BQT-I16,BQT-I,16,MÌ PHÚC KIẾN XÀO HẢI SẢN RAU CỦ,Fujian-Style Stir-Fried Noodles with Seafood and Vegetables,,,1200000,,Đang bán,
+BQT-I17,BQT-I,17,MÌ UDON BÒ ÚC,Udon Noodles with Australian Beef,,,1400000,,Đang bán,
+BQT-I18,BQT-I,18,MÌ XÀO THỊT CỪU CÀ RI NỊ,Stir-Fried Noodles with Lamb and Curry,,,1400000,,Đang bán,
+BQT-I19,BQT-I,19,MÌ UDON XÀO HẢI SẢN RAU CỦ,Stir-Fried Udon with Seafood and Vegetables,,,1400000,,Đang bán,
+BQT-I20,BQT-I,20,MIẾN CUA XO TAY CẦM,Crab Glass Noodles in Clay Pot,,,1600000,,Đang bán,
+BQT-J01,BQT-J,1,LẨU CÁ DIÊU HỒNG MĂNG CHUA,Red Tilapia and Pickled Bamboo Shoot Hot Pot,,,1200000,,Đang bán,
+BQT-J02,BQT-J,2,LẨU GÀ TIỀM ỚT HIỂM,Double-Boiled Chicken and Bird's Eye Chili Hot Pot,,,1200000,,Đang bán,
+BQT-J03,BQT-J,3,LẨU GÀ VƯƠNG QUỐC NẤM,Chicken and Assorted Mushroom Hot Pot,,,1200000,,Đang bán,
+BQT-J04,BQT-J,4,LẨU CÁ LĂNG MĂNG CHUA,Catfish and Pickled Bamboo Shoot Hot Pot,,,1600000,,Đang bán,
+BQT-J05,BQT-J,5,LẨU HẢI SẢN - BÚN,Seafood Hot Pot with Rice Vermicelli,,,1600000,,Đang bán,
+BQT-J06,BQT-J,6,LẨU HẢI SẢN HOA ĐỒNG NỘI - BÚN,Seafood and Wildflower Hot Pot with Rice Vermicelli,,,1600000,,Đang bán,
+BQT-J07,BQT-J,7,LẨU HẢI SẢN VƯƠNG QUỐC NẤM - BÚN,Seafood and Assorted Mushroom Hot Pot with Rice Vermicelli,,,1600000,,Đang bán,
+BQT-J08,BQT-J,8,LẨU SÒ ĐIỆP RAU ĐỒNG NỘI - BÚN,Scallop and Wild Greens Hot Pot with Rice Vermicelli,,,1600000,,Đang bán,
+BQT-J09,BQT-J,9,LẨU THÁI HẢI SẢN - BÚN,Thai-Style Seafood Hot Pot with Rice Vermicelli,,,1600000,,Đang bán,
+BQT-J10,BQT-J,10,LẨU CUA ĐỒNG HẢI SẢN - BÚN,Freshwater Crab and Seafood Hot Pot with Rice Vermicelli,,,1800000,,Đang bán,
+BQT-J11,BQT-J,11,LẨU CÁ TẦM MĂNG CHUA,Sturgeon and Pickled Bamboo Shoot Hot Pot,,,2000000,,Đang bán,
+BQT-J12,BQT-J,12,LẨU TÔM CÀNG - BÚN GẠO,River Prawn Hot Pot with Rice Vermicelli,,,2600000,,Đang bán,
+BQT-K01,BQT-K,1,CHÈ THẠCH VẢI,Sweet Lychee Jelly Dessert,,,600000,,Đang bán,
+BQT-K02,BQT-K,2,CHÈ SEN TUYẾT NHĨ LÔ HỘI,"Sweet Lotus Seed, Snow Fungus and Aloe Vera Soup",,,600000,,Đang bán,
+BQT-K03,BQT-K,3,COCKTAIL TRÁI CÂY CÁC LOẠI,Assorted Fruit Cocktail,,,600000,,Đang bán,
+BQT-K04,BQT-K,4,TRÁI CÂY NHIỆT ĐỚI,Tropical Fruits,,,600000,,Đang bán,
+BQT-K05,BQT-K,5,CHÈ NHÃN CỦ NĂNG TÁO KHÔ,"Sweet Longan, Water Chestnut and Dried Jujube Soup",,,600000,,Đang bán,
+BQT-K06,BQT-K,6,CHÈ SEN CUNG ĐÌNH,Imperial-Style Sweet Lotus Seed Soup,,,600000,,Đang bán,
+BQT-K07,BQT-K,7,CHÈ SEN TUYẾT NHĨ,Sweet Lotus Seed and Snow Fungus Soup,,,600000,,Đang bán,
+BQT-K08,BQT-K,8,CHÈ BẠCH QUẢ TÁO TÀU RONG BIỂN NHẬT,"Sweet Ginkgo Nut, Jujube and Japanese Seaweed Soup",,,600000,,Đang bán,
+BQT-K09,BQT-K,9,RAU CÂU DỪA,Coconut Jelly,,,600000,,Đang bán,
+BQT-K10,BQT-K,10,CHÈ SEN TUYẾT NHĨ RONG BIỂN,"Sweet Lotus Seed, Snow Fungus and Seaweed Soup",,,600000,,Đang bán,
+BQT-K11,BQT-K,11,CHOCOLATE MOUSSE,Chocolate Mousse,,,600000,,Đang bán,
+BQT-K12,BQT-K,12,CHÈ TUYẾT NHĨ TÁO ĐỎ,Sweet Snow Fungus and Red Date Soup,,,600000,,Đang bán,
+BQT-K13,BQT-K,13,TIRAMISU,Tiramisu,,,600000,,Đang bán,
+BQT-K14,BQT-K,14,CHÈ ĐẬU ĐỎ TUYẾT NHĨ,Sweet Red Bean and Snow Fungus Soup,,,600000,,Đang bán,
+BQT-K15,BQT-K,15,BÁNH OPERA,Opera Cake,,,600000,,Đang bán,
+BQT-K16,BQT-K,16,CHÈ KHÚC BẠCH,Khuc Bach Almond Milk Jelly Dessert,,,800000,,Đang bán,
+BQT-K17,BQT-K,17,PASSION CHEESE,Passion Fruit Cheesecake,,,800000,,Đang bán,
+BQT-K18,BQT-K,18,CHÈ KHÚC BẠCH TRÀ XANH,Matcha Khuc Bach Almond Milk Jelly Dessert,,,800000,,Đang bán,
+BQT-K19,BQT-K,19,NHO MỸ,American Grapes,,,800000,,Đang bán,

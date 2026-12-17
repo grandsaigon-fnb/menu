@@ -96,6 +96,8 @@ section.cat h2 small{display:block;font:500 13px/1.4 'Be Vietnam Pro',sans-serif
 .items{display:grid}
 .item{display:flex;align-items:center;gap:12px;padding:12px 0;border-bottom:1px solid var(--line)}
 .item .nm{flex:1}
+.thumb{flex:none;width:64px;height:64px;border-radius:10px;object-fit:cover;background:var(--c)}
+.set-img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;background:var(--c)}
 .item .nm b{display:block;font-weight:500}
 .item .nm small{display:block;color:var(--outline);font-size:13px}
 .item .pr{color:var(--acc);font-weight:600;white-space:nowrap}

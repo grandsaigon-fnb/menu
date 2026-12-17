@@ -32,4 +32,5 @@ Dữ liệu ở workbook Google Sheet riêng `GrandSaigon_Tiec_Data` (không chu
 THAM_SO (phí phục vụ, VAT, số bàn tối thiểu, hotline), NHOM (nhóm A–K), MON (món lẻ, giá / bàn 10 khách),
 SET (25 set + 3 gói khai vị), SET_MON (món trong từng set). Bản chép CSV ở `data/tiec/`.
 Khi publish workbook, dán link CSV của 5 tab vào `TIEC.sheet` đầu file `assets/tiec.js`.
+Ảnh: ghi tên file .webp vào cột `anh` (tab MON cho món, tab SET cho set), đặt file vào `images/tiec/`.
 Phần "Thực đơn của bạn" chỉ tính giá ước tính để tham khảo: không đặt món, không thanh toán, không phải báo giá.
