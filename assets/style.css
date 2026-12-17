@@ -107,3 +107,28 @@ footer .when svg,footer .ext svg{color:var(--acc)}
 footer .ext{display:inline-flex;align-items:center;gap:8px;padding:8px 16px;min-height:40px;border-radius:999px;background:var(--c);border:1px solid var(--line);color:var(--acc);font-weight:500;text-decoration:none}
 footer .ext:empty{display:none}
 @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
+
+/* ===== Tablet và máy tính (điện thoại < 720px giữ nguyên như trên) ===== */
+/* Tablet dọc: khung rộng hơn, món xếp 2 cột */
+@media (min-width:720px){
+  .wrap{max-width:1000px;padding:0 24px}
+  section.cat{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;align-items:stretch}
+  section.cat h2{grid-column:1/-1}
+  .sheet{bottom:auto;top:50%;transform:translateY(-50%);border-radius:20px;border-bottom:1px solid var(--line)}
+  .sheet[open]{animation:none}
+}
+/* Tablet ngang, máy tính: cột trái (tìm món + nhóm món, dính khi cuộn), món bên phải 2 cột */
+@media (min-width:1100px){
+  .wrap{max-width:1240px;padding:0 32px}
+  main.wrap{display:grid;grid-template-columns:260px minmax(0,1fr);column-gap:40px;align-items:start}
+  main.wrap>:not(.side){grid-column:2}
+  .side{grid-column:1;grid-row:1/span 9;position:sticky;top:var(--stick);padding-top:16px;max-height:calc(100vh - var(--stick));overflow:auto;scrollbar-width:thin}
+  .side .search{margin:0 0 12px}
+  .side .cats{flex-direction:column;overflow:visible;padding:0;gap:2px}
+  .side .cats button{border:0;border-left:2px solid var(--line);border-radius:0;background:none;text-align:left;white-space:normal;padding:10px 16px;min-height:44px;font-size:16px}
+  .side .cats button:hover{color:var(--ink)}
+  .side .cats button.on{background:var(--c-low);border-left-color:var(--acc);color:var(--acc)}
+  section.cat{padding-top:24px}
+  .tabs{gap:28px}
+}
+@media (min-width:1500px){ section.cat{grid-template-columns:repeat(3,minmax(0,1fr))} }
