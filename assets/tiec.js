@@ -6,7 +6,13 @@
 {
 const TIEC = {
   imageBase: '../images/tiec/',   // cột anh (MON, SET): tên file .webp trong thư mục images/tiec/
-  sheet: { tham_so: '', nhom: '', mon: '', set: '', set_mon: '' },
+  sheet: {
+    tham_so: 'https://docs.google.com/spreadsheets/d/e/2PACX-1vSFP_-90hQqtEDAB09f4XkA7pmBKvUHWhe9wcxa4turxXd4VP6TNOubYBNMATXX04zcCGBpo93_wMWY/pub?single=true&output=csv&gid=0',
+    nhom: 'https://docs.google.com/spreadsheets/d/e/2PACX-1vSFP_-90hQqtEDAB09f4XkA7pmBKvUHWhe9wcxa4turxXd4VP6TNOubYBNMATXX04zcCGBpo93_wMWY/pub?single=true&output=csv&gid=1',
+    mon: 'https://docs.google.com/spreadsheets/d/e/2PACX-1vSFP_-90hQqtEDAB09f4XkA7pmBKvUHWhe9wcxa4turxXd4VP6TNOubYBNMATXX04zcCGBpo93_wMWY/pub?single=true&output=csv&gid=2',
+    set: 'https://docs.google.com/spreadsheets/d/e/2PACX-1vSFP_-90hQqtEDAB09f4XkA7pmBKvUHWhe9wcxa4turxXd4VP6TNOubYBNMATXX04zcCGBpo93_wMWY/pub?single=true&output=csv&gid=3',
+    set_mon: 'https://docs.google.com/spreadsheets/d/e/2PACX-1vSFP_-90hQqtEDAB09f4XkA7pmBKvUHWhe9wcxa4turxXd4VP6TNOubYBNMATXX04zcCGBpo93_wMWY/pub?single=true&output=csv&gid=4'
+  },
   backup: {
     tham_so: '../data/tiec/tham_so.csv', nhom: '../data/tiec/nhom.csv', mon: '../data/tiec/mon.csv',
     set: '../data/tiec/set.csv', set_mon: '../data/tiec/set_mon.csv'
