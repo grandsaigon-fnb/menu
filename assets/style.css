@@ -9,8 +9,10 @@ svg.i{width:20px;height:20px;flex:none;fill:none;stroke:currentColor;stroke-widt
 
 /* Đầu trang */
 header.top .wrap{display:flex;align-items:flex-start;justify-content:space-between;gap:12px;padding-top:20px;padding-bottom:14px}
+.id{display:flex;align-items:center;gap:12px;min-width:0}
+.logo{width:48px;height:48px;border-radius:8px;flex:none}
 .brand p{margin:0 0 4px;color:var(--acc);font-size:13px;font-weight:500;letter-spacing:.06em;text-transform:uppercase}
-.brand h1{font:600 clamp(28px,7.5vw,36px)/1.15 var(--head);margin:0;letter-spacing:-.25px;text-wrap:balance}
+.brand h1{font:600 clamp(24px,6.4vw,34px)/1.15 var(--head);margin:0;letter-spacing:-.25px;text-wrap:balance}
 .lang{display:flex;border:1px solid var(--line);border-radius:999px;padding:3px;background:var(--c);flex:none;margin-top:4px}
 .lang button{border:0;background:none;min-width:48px;min-height:40px;border-radius:999px;font-weight:600;font-size:15px;color:var(--mute);cursor:pointer;transition:background .12s ease-out,color .12s ease-out}
 .lang button[aria-pressed=true]{background:var(--acc);color:var(--on-acc)}
