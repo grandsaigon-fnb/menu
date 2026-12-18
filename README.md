@@ -44,7 +44,7 @@ Chung workbook `GrandSaigon_Tiec_Data`, thêm 2 tab: BUFFET_MENU (8 menu, giá V
 và BUFFET_MON (món theo nhóm A–O của từng menu; cột nhom_vi là tên nhóm hiện trên web). THAM_SO có các dòng `buffet_*`
 (tên trang, khách tối thiểu, tuổi miễn phí, tỷ lệ giá trẻ em, ghi chú); phí phục vụ, VAT, hotline dùng chung với tiệc bàn.
 Menu cố định, khách chỉ xem và ước tính giá theo số người lớn / trẻ em. Bản chép CSV ở `data/buffet/`.
-Ảnh menu: Drive `Goc/Tiec`, tên file = mã menu (vd `BF700_01.jpg`). Nút "Tiệc bàn | Tiệc Buffet | Cơm đoàn" nối 3 trang tiệc.
+Ảnh menu: Drive `Goc/Tiec`, tên file = mã menu (vd `BF700_01.jpg`). Nút "Tiệc bàn | Tiệc Buffet" chỉ nối 2 trang tiệc.
 
 
 ## Menu Cơm Đoàn (/com-doan/)
@@ -53,6 +53,7 @@ Thực đơn cơm khách đoàn (đại lý, công ty, sự kiện): 15 thực �
 Dữ liệu trong workbook tiệc: COMDOAN_MENU (mã CD01–CD15, giá bán nett / bàn), COMDOAN_MON (món theo nhóm A–F:
 Khai vị, Món mặn, Món xào, Canh, Cơm, Tráng miệng). THAM_SO có các dòng `comdoan_*`. Bản chép CSV ở `data/com-doan/`.
 Web chỉ hiện giá bán nett (đã gồm phí phục vụ và VAT), không cộng thêm; khách ước tính theo số bàn.
+Trang độc lập: không có nút chuyển sang /tiec/ hay /buffet/ và ngược lại (anh Vũ chốt 18/12).
 ## Ảnh món (tự động từ Google Drive)
 
 Chép ảnh vào Drive `Grand Saigon QR Menu/03_Hinh anh mon/Goc/<menu>` (Lounge, IRD, Heritage, Tiec),
