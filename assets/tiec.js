@@ -181,6 +181,7 @@ const tel = h => String(h || '').replace(/[^\d+]/g, '');
 function renderTop(){
   const D = S.data, L = UI[S.lang];
   document.documentElement.lang = S.lang;
+  document.querySelectorAll('.switch a').forEach(a => a.textContent = a.dataset[S.lang]);
   $('#title').textContent = D.P['ten_trang_' + S.lang] || D.P.ten_trang_vi || $('#title').textContent;
   document.title = $('#title').textContent + ' – Hotel Grand Saigon';
   document.querySelectorAll('.seg button').forEach(b => b.setAttribute('aria-pressed', b.dataset.lang === S.lang));
