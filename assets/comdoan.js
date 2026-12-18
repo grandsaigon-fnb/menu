@@ -2,7 +2,7 @@
    Dữ liệu: workbook "GrandSaigon_Tiec_Data" (chung với tiệc bàn và buffet): THAM_SO (các dòng comdoan_*, hotline),
    COMDOAN_MENU (thực đơn, giá bán nett / bàn) và COMDOAN_MON (9 món theo nhóm A–F của từng thực đơn).
    Đọc theo thứ tự: link "Publish to web" -> bản lưu trên máy khách -> bản chép data/com-doan/ trong repo.
-   Chỉ hiện GIÁ BÁN NETT (đã gồm phí phục vụ và VAT), không cộng thêm. Ước tính chỉ để tham khảo, không phải báo giá. */
+   Hiện giá nett (đã gồm phí phục vụ và VAT) và giá ++ = nett / ((1+phí PV)(1+VAT)), vd 5% và 8% -> chia 1,134. Ước tính chỉ để tham khảo, không phải báo giá. */
 {
 const PUB = 'https://docs.google.com/spreadsheets/d/e/2PACX-1vSFP_-90hQqtEDAB09f4XkA7pmBKvUHWhe9wcxa4turxXd4VP6TNOubYBNMATXX04zcCGBpo93_wMWY/pub?single=true&output=csv&gid=';
 const CD = {
@@ -18,11 +18,12 @@ const UI = {
         min: (b, g) => `Tối thiểu ${b} bàn (${g} khách).`,
         belowMin: b => `Dưới ${b} bàn: vui lòng liên hệ bộ phận tiệc để được tư vấn.`,
         line: (n, p) => `${n} bàn × ${p}`, guests: n => `Khoảng ${n} khách`,
-        incl: 'Đã gồm phí phục vụ và VAT', total: 'Tổng ước tính (nett)',
+        incl: 'Đã gồm phí phục vụ và VAT', total: 'Tổng ước tính (nett)', pp: '++', sub: 'Tiền ăn (giá ++)',
+        svc: p => `Phí phục vụ (${p})`, vat: p => `VAT (${p})`, ppNote: 'Giá ++ chưa gồm phí phục vụ và VAT',
         disc: 'Giá ước tính để tham khảo, không phải báo giá cuối cùng. Vui lòng liên hệ bộ phận tiệc để được tư vấn và báo giá chính thức.',
         copy: 'Sao chép', copied: 'Đã sao chép', call: 'Gọi bộ phận tiệc', hot: 'Bộ phận tiệc',
         bar: n => `${n} bàn`, view: 'Xem ước tính',
-        note: n => `Giá bán nett tính theo VNĐ cho 1 bàn ${n} khách, đã gồm phí phục vụ và VAT.`,
+        note: (n, s, v) => `Giá tính theo VNĐ cho 1 bàn ${n} khách. Giá nett đã gồm ${s} phí phục vụ và ${v} VAT; giá ++ chưa gồm.`,
         offline: 'Đang xem bản lưu gần nhất do mất kết nối.', error: 'Chưa tải được menu. Vui lòng thử lại.',
         textHead: 'Ước tính cơm đoàn – Hotel Grand Saigon' },
   en: { cur: 'VND', perTable: '/ table', nett: 'nett',
@@ -32,11 +33,12 @@ const UI = {
         min: (b, g) => `Minimum ${b} table${b === 1 ? '' : 's'} (${g} guests).`,
         belowMin: b => `For fewer than ${b} table${b === 1 ? '' : 's'}, please contact our banquet team.`,
         line: (n, p) => `${n} table${n === 1 ? '' : 's'} × ${p}`, guests: n => `About ${n} guests`,
-        incl: 'Service charge and VAT included', total: 'Estimated total (nett)',
+        incl: 'Service charge and VAT included', total: 'Estimated total (nett)', pp: '++', sub: 'Food (++ price)',
+        svc: p => `Service charge (${p})`, vat: p => `VAT (${p})`, ppNote: '++ price excludes service charge and VAT',
         disc: 'This is an estimate for reference only, not a final quotation. Please contact our banquet team for advice and an official quotation.',
         copy: 'Copy', copied: 'Copied', call: 'Call banquet team', hot: 'Banquet team',
         bar: n => `${n} table${n === 1 ? '' : 's'}`, view: 'View estimate',
-        note: n => `Nett prices in VND per table of ${n}, service charge and VAT included.`,
+        note: (n, s, v) => `Prices in VND per table of ${n}. Nett prices include ${s} service charge and ${v} VAT; ++ prices exclude them.`,
         offline: 'You are viewing the last saved menu (offline).', error: 'The menu could not be loaded. Please try again.',
         textHead: 'Group meal estimate – Hotel Grand Saigon' }
 };
@@ -63,6 +65,8 @@ function parseCSV(text){
 }
 const num = v => Number(String(v || '').replace(/\D/g, '')) || 0;
 const hidden = s => fold(s) === 'an';
+const pct = v => { const s = String(v || '').trim().replace(',', '.'); if (!s) return null; const n = parseFloat(s); if (isNaN(n)) return null; return s.includes('%') || n > 1 ? n / 100 : n };
+const pc = x => Math.round(x * 1000) / 10 + '%';
 
 const S = { lang: 'vi', tier: '', data: null, offline: false, pick: { menu: '', b: 0 } };
 const saved = store.get(LANGKEY);
@@ -91,13 +95,16 @@ function prepare(raw){
     dishes: raw.mon.filter(x => x.menu_id === m.menu_id).sort((a,b) => a.ma_nhom.localeCompare(b.ma_nhom) || num(a.thu_tu) - num(b.thu_tu)) }));
   const byId = Object.fromEntries(menus.map(m => [m.menu_id, m]));
   const tiers = [...new Set(menus.map(m => m.price))].sort((a,b) => a - b);
-  return { P, menus, byId, tiers, guests: num(P.comdoan_so_khach_moi_ban) || 10, min: P.comdoan_ban_toi_thieu === '' ? 0 : (num(P.comdoan_ban_toi_thieu) || 1) };
+  const svc = pct(P.phi_phuc_vu) ?? 0.05, vat = pct(P.vat) ?? 0.08;
+  menus.forEach(m => m.pp = Math.round(m.price / ((1 + svc) * (1 + vat))));
+  return { P, menus, byId, tiers, svc, vat, guests: num(P.comdoan_so_khach_moi_ban) || 10, min: P.comdoan_ban_toi_thieu === '' ? 0 : (num(P.comdoan_ban_toi_thieu) || 1) };
 }
 
 function calc(){
   const D = S.data, m = D.byId[S.pick.menu] || D.menus[0], b = Math.max(0, S.pick.b | 0);
   const below = b < Math.max(1, D.min);
-  return { m, b, total: b * m.price, below, ok: !below };
+  const sub = b * m.pp, total = b * m.price, svc = Math.round(sub * D.svc), vat = total - sub - svc;
+  return { m, b, sub, svc, vat, total, below, ok: !below };
 }
 
 const ICON = {
@@ -119,7 +126,7 @@ function renderTop(){
   $('#title').textContent = D.P['comdoan_ten_trang_' + S.lang] || D.P.comdoan_ten_trang_vi || $('#title').textContent;
   document.title = $('#title').textContent + ' – Hotel Grand Saigon';
   document.querySelectorAll('.seg button').forEach(b => b.setAttribute('aria-pressed', b.dataset.lang === S.lang));
-  $('#fnote').textContent = L.note(D.guests);
+  $('#fnote').textContent = L.note(D.guests, pc(D.svc), pc(D.vat));
   $('#fextra').textContent = D.P['comdoan_ghi_chu_' + S.lang] || D.P.comdoan_ghi_chu_vi || ''; $('#fextra').hidden = !$('#fextra').textContent;
   const h = D.P.hotline;
   $('#fhot').innerHTML = h ? `${esc(L.hot)}: <a href="tel:${esc(tel(h))}">${esc(h)}</a>` : ''; $('#fhot').hidden = !h;
@@ -138,6 +145,7 @@ function renderMenus(){
       <div class="set-hd">
         <h3>${esc(T(m, 'ten'))}</h3>
         <p class="price num"><b>${money(m.price)}</b><span>${esc(L.cur)} ${esc(L.nett)} ${esc(L.perTable)}</span></p>
+        <p class="price num pp"><b>${money(m.pp)}</b><span>${esc(L.cur)}${esc(L.pp)} ${esc(L.perTable)}</span></p>
       </div>
       <div class="groups">${groups.map(x => `<h4>${esc(x.g)}</h4><ul>${x.ds.map(d => `<li>${esc(T(d, 'ten'))}${S.lang === 'vi' && d.ten_en ? `<small>${esc(d.ten_en)}</small>` : ''}</li>`).join('')}</ul>`).join('')}</div>
       <div class="set-ft"><button type="button" class="btn ${on ? '' : 'ghost '}wide" data-menu="${esc(m.menu_id)}" aria-pressed="${on}">${esc(on ? L.picked : L.pick)}</button></div>
@@ -167,8 +175,9 @@ function renderOut(){
   $('#estOut').innerHTML = `
     <p class="hint">${esc(L.min(mn, mn * D.guests))}</p>
     ${r.below ? `<p class="stop">${esc(L.belowMin(mn))}</p>` : `<table class="sum" style="margin-top:12px"><tbody>
-      <tr><td>${esc(L.line(r.b, money(r.m.price)))}<small style="display:block">${esc(L.guests(r.b * D.guests))}</small></td><td>${money(r.total)}</td></tr>
-      <tr><td>${esc(L.incl)}</td><td></td></tr>
+      <tr><td>${esc(L.line(r.b, money(r.m.pp) + L.pp))}<small style="display:block">${esc(L.guests(r.b * D.guests))}</small></td><td>${money(r.sub)}</td></tr>
+      <tr><td>${esc(L.svc(pc(D.svc)))}</td><td>${money(r.svc)}</td></tr>
+      <tr><td>${esc(L.vat(pc(D.vat)))}</td><td>${money(r.vat)}</td></tr>
       <tr class="total"><td>${esc(L.total)}</td><td>${money(r.total)} ${esc(L.cur)}</td></tr>
     </tbody></table>`}
     <p class="disc">${esc(L.disc)}</p>`;
@@ -189,9 +198,9 @@ function render(){ renderTop(); renderMenus(); renderEst(); renderBar() }
 let toastT;
 function toast(msg){ const t = $('#toast'); t.textContent = msg; t.hidden = false; clearTimeout(toastT); toastT = setTimeout(() => t.hidden = true, 1800) }
 function estText(){
-  const D = S.data, L = UI[S.lang], r = calc(), lines = [L.textHead, `${T(r.m, 'ten')}: ${money(r.m.price)} ${L.cur} ${L.nett} ${L.perTable}`];
+  const D = S.data, L = UI[S.lang], r = calc(), lines = [L.textHead, `${T(r.m, 'ten')}: ${money(r.m.price)} ${L.cur} ${L.nett} / ${money(r.m.pp)} ${L.cur}${L.pp} ${L.perTable}`];
   let g = ''; r.m.dishes.forEach(d => { const n = T(d, 'nhom'); if (n !== g){ lines.push('', n); g = n } lines.push('- ' + T(d, 'ten')) });
-  lines.push('', `${L.line(r.b, money(r.m.price))} (${L.guests(r.b * D.guests)})`, `${L.total}: ${money(r.total)} ${L.cur}`, L.incl, '', L.disc);
+  lines.push('', `${L.line(r.b, money(r.m.pp) + L.pp)} (${L.guests(r.b * D.guests)}): ${money(r.sub)}`, `${L.svc(pc(S.data.svc))}: ${money(r.svc)}`, `${L.vat(pc(S.data.vat))}: ${money(r.vat)}`, `${L.total}: ${money(r.total)} ${L.cur}`, '', L.disc);
   return lines.join('\n');
 }
 function setCount(v){ S.pick.b = Math.max(0, v | 0); savePick(); const i = $('#in-b'); if (i && i.value !== String(S.pick.b)) i.value = S.pick.b; renderOut(); renderBar() }

@@ -52,7 +52,7 @@ Menu cố định, khách chỉ xem và ước tính giá theo số người l�
 Thực đơn cơm khách đoàn (đại lý, công ty, sự kiện): 15 thực đơn cố định 9 món, bàn 10 khách.
 Dữ liệu trong workbook tiệc: COMDOAN_MENU (mã CD01–CD15, giá bán nett / bàn), COMDOAN_MON (món theo nhóm A–F:
 Khai vị, Món mặn, Món xào, Canh, Cơm, Tráng miệng). THAM_SO có các dòng `comdoan_*`. Bản chép CSV ở `data/com-doan/`.
-Web chỉ hiện giá bán nett (đã gồm phí phục vụ và VAT), không cộng thêm; khách ước tính theo số bàn.
+Web hiện giá nett và giá ++ (= nett chia (1+phí PV)(1+VAT), 5% và 8% → chia 1,134; lấy từ THAM_SO phi_phuc_vu, vat). Ước tính theo số bàn: tiền ++, phí PV, VAT, tổng nett.
 Trang độc lập: không có nút chuyển sang /tiec/ hay /buffet/ và ngược lại (anh Vũ chốt 18/12).
 ## Ảnh món (tự động từ Google Drive)
 
